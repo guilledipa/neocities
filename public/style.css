@@ -1,67 +1,362 @@
+/* ==========================================================================
+   guilledipa.neocities.org - Estilo Web Personal 1997-1998
+   ========================================================================== */
+
 body {
     background-image: url('images/bg_stars.gif');
     background-repeat: repeat;
     background-color: #000000;
-    color: #FFFF00; /* Yellow */
-    font-family: "Comic Sans MS", "Comic Sans", "Impact", "Papyrus", sans-serif;
-    margin: 20px;
+    color: #FFFF00;
+    font-family: "Comic Sans MS", "Comic Sans", Verdana, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.45;
+    margin: 16px;
 }
 
-/* Links */
+/* Tema alternativo fondo mármol (para la galería de GIFs) */
+body.marble-theme {
+    background-image: url('images/marble.gif');
+    background-color: #DCDCDC;
+    color: #000080;
+    font-family: "Times New Roman", Times, Georgia, serif;
+}
+
+body.marble-theme a:link {
+    color: #0000EE;
+}
+
+body.marble-theme a:visited {
+    color: #551A8B;
+}
+
+body.marble-theme h1,
+body.marble-theme h2,
+body.marble-theme h3 {
+    color: #800000;
+}
+
+/* Enlaces legibles sobre fondo oscuro */
 a:link {
-    color: #0000FF;
+    color: #00FFFF;
     text-decoration: underline;
 }
 
 a:visited {
-    color: #800080;
+    color: #FF66FF;
 }
 
-/* Simulated blink tag */
+a:hover,
+a:active {
+    color: #FFFFFF;
+    background-color: #000080;
+}
+
+/* Etiqueta <blink> simulada */
 blink, .blink {
-    animation: blinker 1s linear infinite;
+    animation: blinker 1s steps(2, start) infinite;
 }
 
 @keyframes blinker {
     50% { opacity: 0; }
 }
 
-/* Marquee style */
-marquee {
-    font-size: 18px;
+/* Marquesina clásica */
+marquee, .marquee-box {
+    font-size: 16px;
     font-weight: bold;
-    color: #00FF00; /* Fluorescent Green */
+    color: #00FF00;
+    background-color: #000022;
+    border: 3px double #00FF00;
+    padding: 6px;
+    display: block;
+}
+
+/* Tabla principal estilo 800x600 pero adaptable en móviles */
+.main-frame {
+    width: 100%;
+    max-width: 800px;
     background-color: #000000;
-    border: 3px double #808080;
-    padding: 5px;
+    border: 3px ridge #C0C0C0;
+    border-collapse: separate;
+    border-spacing: 3px;
 }
 
-table {
-    border-color: #808080;
+.main-frame td {
+    border: 1px solid #808080;
+    padding: 12px;
 }
 
-td {
-    padding: 10px;
+.sidebar-cell {
+    width: 185px;
+    background-color: #06061A;
+    vertical-align: top;
 }
 
-h1, h2, h3 {
-    color: #00FF00; /* Fluorescent Green */
-    text-transform: uppercase;
+.content-cell {
+    vertical-align: top;
+    background-color: #000000;
 }
 
-.visitor-counter {
-    background-color: #000;
-    color: #0f0;
-    font-family: 'Courier New', Courier, monospace;
+@media (max-width: 680px) {
+    .main-frame,
+    .main-frame tbody,
+    .main-frame tr,
+    .main-frame td {
+        display: block;
+        width: auto !important;
+        box-sizing: border-box;
+    }
+}
+
+/* Botones de navegación estilo Windows 95 */
+.win95-nav {
+    list-style: none;
+    padding: 0;
+    margin: 8px 0;
+}
+
+.win95-nav li {
+    margin-bottom: 6px;
+}
+
+.win95-btn {
+    display: block;
+    background-color: #C0C0C0;
+    color: #000000 !important;
+    font-family: "MS Sans Serif", Tahoma, Arial, sans-serif;
+    font-size: 13px;
     font-weight: bold;
-    font-size: 24px;
-    padding: 5px 10px;
-    border: 3px inset #808080;
-    display: inline-block;
+    text-decoration: none !important;
+    text-align: center;
+    padding: 5px 8px;
+    border-top: 2px solid #FFFFFF;
+    border-left: 2px solid #FFFFFF;
+    border-right: 2px solid #404040;
+    border-bottom: 2px solid #404040;
+    cursor: pointer;
 }
 
-hr {
+.win95-btn:hover {
+    background-color: #D8D8D8 !important;
+    color: #000080 !important;
+}
+
+.win95-btn:active,
+.win95-btn.active {
+    border-top: 2px solid #404040;
+    border-left: 2px solid #404040;
+    border-right: 2px solid #FFFFFF;
+    border-bottom: 2px solid #FFFFFF;
+    background-color: #B0B0B0 !important;
+}
+
+/* Encabezados */
+h1, h2, h3 {
+    color: #00FF00;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 10px;
+    margin-bottom: 8px;
+}
+
+.rainbow-title {
+    font-family: Impact, "Arial Black", "Comic Sans MS", sans-serif;
+    font-size: 30px;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 0 #FF00FF, 4px 4px 0 #000080;
+    color: #00FF00;
+    margin: 6px 0 12px 0;
+}
+
+/* Separadores */
+hr.retro-hr {
+    border: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #FF0000, #FF9900, #FFFF00, #00FF00, #00FFFF, #0000FF, #FF00FF);
+    margin: 14px 0;
+}
+
+hr.green-hr {
     border: 0;
     height: 2px;
-    background-image: linear-gradient(to right, rgba(0, 255, 0, 0), rgba(0, 255, 0, 0.75), rgba(0, 255, 0, 0));
+    background-color: #00FF00;
+    margin: 10px 0;
+}
+
+/* Imágenes pixeladas sin deformación */
+img.pixel-art {
+    image-rendering: pixelated;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Caja de estado / novedades estilo panel */
+.retro-box {
+    background-color: #0A0A28;
+    border: 2px ridge #00FFFF;
+    padding: 10px 12px;
+    margin: 12px 0;
+}
+
+.new-badge {
+    display: inline-block;
+    background-color: #FF0000;
+    color: #FFFF00;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    font-weight: bold;
+    padding: 1px 4px;
+    border: 1px solid #FFFF00;
+    vertical-align: middle;
+    margin-right: 4px;
+}
+
+/* Mini Reproductor estilo Winamp */
+.winamp-box {
+    background-color: #202430;
+    border-top: 2px solid #5A6278;
+    border-left: 2px solid #5A6278;
+    border-right: 2px solid #0C0E14;
+    border-bottom: 2px solid #0C0E14;
+    padding: 6px;
+    margin: 10px 0;
+    font-family: "Courier New", Courier, monospace;
+    color: #00FF00;
+    text-align: left;
+}
+
+.winamp-titlebar {
+    background: linear-gradient(90deg, #000080, #1084D0);
+    color: #FFFFFF;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 2px 5px;
+    margin-bottom: 5px;
+    letter-spacing: 0.5px;
+}
+
+.winamp-screen {
+    background-color: #000000;
+    border: 2px inset #404858;
+    padding: 4px 6px;
+    font-size: 11px;
+    color: #00FF00;
+    margin-bottom: 6px;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+.winamp-controls {
+    display: flex;
+    gap: 4px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.winamp-btn {
+    background-color: #C0C0C0;
+    color: #000000;
+    border-top: 2px solid #FFFFFF;
+    border-left: 2px solid #FFFFFF;
+    border-right: 2px solid #404040;
+    border-bottom: 2px solid #404040;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 2px 7px;
+    cursor: pointer;
+}
+
+.winamp-btn:active {
+    border-top: 2px solid #404040;
+    border-left: 2px solid #404040;
+    border-right: 2px solid #FFFFFF;
+    border-bottom: 2px solid #FFFFFF;
+}
+
+/* Contador de visitas LED */
+.visitor-counter {
+    background-color: #000000;
+    color: #00FF00;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    font-size: 26px;
+    letter-spacing: 3px;
+    padding: 5px 12px;
+    border: 3px inset #808080;
+    display: inline-block;
+    text-shadow: 0 0 6px #00FF00;
+}
+
+/* Guestbook */
+.guestbook-form table {
+    width: 100%;
+    background-color: #080818;
+    border: 2px outset #808080;
+}
+
+.guestbook-form input[type="text"],
+.guestbook-form input[type="email"],
+.guestbook-form select,
+.guestbook-form textarea {
+    background-color: #FFFFFF;
+    color: #000000;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 13px;
+    border: 2px inset #808080;
+    padding: 3px 5px;
+    width: 96%;
+    box-sizing: border-box;
+}
+
+.guestbook-entry {
+    background-color: #0A0A20;
+    border: 1px dashed #00FF00;
+    padding: 8px 10px;
+    margin-top: 8px;
+    text-align: left;
+    font-size: 13px;
+}
+
+.guestbook-meta {
+    color: #00FFFF;
+    font-weight: bold;
+    font-size: 12px;
+    margin-bottom: 4px;
+}
+
+/* Botones 88x31 hechos en CSS para complementar los GIFs */
+.badge-88x31 {
+    display: inline-block;
+    width: 88px;
+    height: 31px;
+    box-sizing: border-box;
+    border-top: 2px solid #FFFFFF;
+    border-left: 2px solid #FFFFFF;
+    border-right: 2px solid #404040;
+    border-bottom: 2px solid #404040;
+    font-family: Verdana, Arial, sans-serif;
+    font-size: 9px;
+    font-weight: bold;
+    line-height: 1.15;
+    text-align: center;
+    padding-top: 3px;
+    text-decoration: none !important;
+    vertical-align: middle;
+}
+
+.badge-notepad {
+    background-color: #000080;
+    color: #FFFFFF !important;
+}
+
+.badge-html4 {
+    background-color: #C0C0C0;
+    color: #000000 !important;
+}
+
+.badge-800x600 {
+    background-color: #004000;
+    color: #00FF00 !important;
 }

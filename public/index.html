@@ -1,97 +1,159 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Mi Pagina Personal de Neocities</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GuilleDiPa '98 - Mi Página Personal de Neocities</title>
     <link rel="stylesheet" type="text/css" href="style.css">
 </head>
-<body bgcolor="#000000" text="#FFFF00" link="#0000FF" vlink="#800080">
-
-<embed src="audio/music.mid" autostart="true" loop="true" hidden="true">
-<noembed>
-    <bgsound src="audio/music.mid" loop="infinite">
-</noembed>
+<body bgcolor="#000000" text="#FFFF00" link="#00FFFF" vlink="#FF66FF">
 
 <center>
-    <h1 class="blink">¡BIENVENIDOS A MI SITIO PERSONAL!</h1>
-    <table border="1" width="800" bgcolor="#000000" bordercolor="#808080">
+    <h1 class="rainbow-title blink">¡BIENVENIDOS A MI SITIO PERSONAL!</h1>
+
+    <table class="main-frame" border="1" bgcolor="#000000" bordercolor="#808080">
         <tr>
             <td colspan="2">
-                <marquee scrollamount="5">*** ¡Bienvenidos a mi sitio personal! *** Sientase como en su casa... *** No se olvide de firmar el Guestbook ***</marquee>
+                <marquee scrollamount="5">
+                    *** ¡Bienvenidos a GuilleDiPa '98! *** Siéntase como en su casa... *** Conexión recomendada: Módem 56k US Robotics *** ¡No se olvide de firmar el Guestbook! ***
+                </marquee>
             </td>
         </tr>
         <tr>
             <!-- Sidebar -->
-            <td width="150" valign="top" align="center">
-                <img src="images/under_construction.gif" width="100" alt="Bajo Construccion"><br>
-                <font size="4"><b>MENU</b></font>
-                <hr color="#00FF00">
-                <ul align="left">
-                    <li><a href="index.html">Inicio</a></li>
-                    <li><a href="#intereses">Mis Intereses</a></li>
-                    <li><a href="#guestbook">Libro de Visitas</a></li>
+            <td class="sidebar-cell" valign="top" align="center">
+                <img src="images/torch.gif" class="pixel-art" width="70" alt="Barrera luminosa de sitio en construcción"><br>
+                <font size="4" color="#00FF00"><b>:: MENÚ ::</b></font>
+                <hr class="green-hr">
+
+                <ul class="win95-nav">
+                    <li><a class="win95-btn active" href="index.html">🏠 Inicio</a></li>
+                    <li><a class="win95-btn" href="intereses.html">💾 Mis Intereses</a></li>
+                    <li><a class="win95-btn" href="gifs.html">🖼️ Galería de GIFs</a></li>
+                    <li><a class="win95-btn" href="links.html">🌐 Links &amp; Webring</a></li>
+                    <li><a class="win95-btn" href="#guestbook">📖 Libro de Visitas</a></li>
                 </ul>
-                <hr color="#00FF00">
-                <img src="images/torch.gif" width="50" alt="Antorcha"><br>
-                <img src="images/torch.gif" width="50" alt="Antorcha"><br>
-                <img src="images/torch.gif" width="50" alt="Antorcha">
+
+                <hr class="green-hr">
+
+                <!-- Mini reproductor Winamp -->
+                <div class="winamp-box">
+                    <div class="winamp-titlebar">WINAMP v1.98 - MIDI</div>
+                    <div class="winamp-screen" id="winamp-status">■ Apretá PLAY para música</div>
+                    <div class="winamp-controls">
+                        <button type="button" class="winamp-btn" id="winamp-play">▶ PLAY</button>
+                        <button type="button" class="winamp-btn" id="winamp-stop">■ STOP</button>
+                    </div>
+                    <div style="margin-top: 5px; font-size: 10px; color: #C0C0C0;">
+                        Archivo original: <a href="audio/music.mid">music.mid</a>
+                    </div>
+                </div>
+
+                <hr class="green-hr">
+
+                <div style="font-size: 11px; color: #00FFFF;">
+                    <b>ESTADO DEL SITIO:</b><br>
+                    Siempre en construcción<br><br>
+                    <img src="images/torch.gif" class="pixel-art" width="60" alt="Obra en curso">
+                </div>
             </td>
 
-            <!-- Main Content -->
-            <td width="650" valign="top">
+            <!-- Contenido Principal -->
+            <td class="content-cell" valign="top">
                 <center>
-                    <img src="images/welcome.gif" alt="WELCOME"><br>
-                </center>
-                <p>Hola! Esta es mi pagina personal en Neocities. La hice totalmente a mano usando el Bloc de Notas de Windows 95. Espero que te guste!</p>
-                <p>Este sitio esta optimizado para una resolucion de 800x600 y se ve mejor en Netscape Navigator 4.0.</p>
-
-                <center>
-                    <img src="images/baby.gif" width="150" alt="Dancing Baby"><br>
-                    <font size="2">¡Miren al bebe bailarín!</font>
+                    <img src="images/under_construction.gif" class="pixel-art" width="380" alt="Sitio web bajo construcción">
                 </center>
 
+                <p>
+                    ¡Hola! Esta es mi página personal en <b>Neocities</b>. La armé artesanalmente como en los mejores años de la Web 1.0, inspirada en el <i>Bloc de Notas de Windows 95</i>. ¡Espero que la pases genial navegándola!
+                </p>
+                <p>
+                    <font color="#00FFFF"><b>Nota técnica:</b></font> Optimizada para una resolución de <b>800×600</b> (256 colores) y pensada para disfrutarla en <i>Netscape Navigator 4.0</i> o <i>Internet Explorer 4</i>.
+                </p>
+
+                <div class="retro-box">
+                    <font color="#00FF00"><b>⚡ NOVEDADES (WHAT'S NEW!):</b></font><br>
+                    <span class="new-badge">NEW!</span> ¡Agregamos reproductor estilo Winamp sin descargas molestas!<br>
+                    <span class="new-badge">NEW!</span> Nueva <a href="gifs.html">Galería de GIFs</a> con fondo mármol clásico y <a href="links.html">Directorio de Links</a>.<br>
+                    <span class="new-badge">NEW!</span> El Libro de Visitas ahora guarda tu firma en la página.
+                </div>
+
                 <center>
-                    <img src="images/rainbow_line.gif" width="400" height="20" alt="-------">
+                    <img src="images/baby.gif" class="pixel-art" width="150" alt="Bebé bailarín 3D de los 90"><br>
+                    <font size="2" color="#FFFF00"><i>¡Miren al bebé bailarín! (Ooga-Chaka.gif)</i></font>
+                </center>
+
+                <center style="margin: 14px 0;">
+                    <img src="images/rainbow_line.gif" class="pixel-art" width="440" alt="Separador de construcción">
                 </center>
 
                 <a name="intereses"></a>
-                <font color="#00FF00" size="5"><b>MIS INTERESES</b></font>
+                <h2>MIS INTERESES PRINCIPALES</h2>
                 <ul>
-                    <li>Programar en HTML 4.0 (sin CSS moderno!)</li>
-                    <li>Navegar por la Superautopista de la Informacion</li>
-                    <li>Coleccionar GIFs animados de gatitos y construccion</li>
-                    <li>Escuchar Soda Stereo en formato MIDI</li>
-                    <li>Jugar al Doom II por modem</li>
+                    <li>Programar en <b>HTML 4.0</b> puro (tablas anidadas y sin frameworks raros)</li>
+                    <li>Explorar la <b>Superautopista de la Información</b> con música de fondo</li>
+                    <li>Coleccionar <b>GIFs animados</b> de construcción, llamas y marcianitos</li>
+                    <li>Escuchar <b>Soda Stereo</b> en formato MIDI con tarjeta SoundBlaster 16</li>
+                    <li>Jugar al <b>Doom II</b> en red por módem de 56k (¡no atiendan el teléfono!)</li>
                 </ul>
+                <p align="right">
+                    <a href="intereses.html"><b>👉 Ver la lista completa en Mis Intereses &gt;&gt;</b></a>
+                </p>
 
-                <center>
-                    <img src="images/rainbow_line.gif" width="400" height="20" alt="-------">
-                </center>
+                <hr class="retro-hr">
 
                 <a name="guestbook"></a>
-                <font color="#00FF00" size="5"><b>LIBRO DE VISITAS (GUESTBOOK)</b></font>
-                <form>
-                    Nombre: <input type="text" size="30"><br>
-                    E-mail: <input type="text" size="30"><br>
-                    Comentario:<br>
-                    <textarea rows="5" cols="40"></textarea><br>
-                    <input type="submit" value="¡Firmar mi Guestbook!">
-                </form>
+                <h2>LIBRO DE VISITAS (GUESTBOOK)</h2>
+                <p><font size="2">¡Dejá tu firma antes de desconectar el módem! Se guarda en tu navegador.</font></p>
 
-                <center>
-                    <img src="images/rainbow_line.gif" width="400" height="20" alt="-------">
-                </center>
-
-                <center>
-                    <font color="#FFFF00"><b>Webring de Sitios Amigos</b></font><br>
-                    <table border="1" cellpadding="5">
+                <form id="guestbook-form" class="guestbook-form">
+                    <table cellpadding="6" cellspacing="2">
                         <tr>
-                            <td><a href="#"><font color="#0000FF"><< Anterior</font></a></td>
-                            <td> [ <a href="#"><font color="#0000FF">Sitio Aleatorio</font></a> ] </td>
-                            <td><a href="#"><font color="#0000FF">Siguiente >></font></a></td>
+                            <td width="110"><b>Nombre / Nick:</b></td>
+                            <td><input type="text" id="gb-nombre" maxlength="40" placeholder="Ej: cyber_gaucho98"></td>
+                        </tr>
+                        <tr>
+                            <td><b>Ciudad / País:</b></td>
+                            <td><input type="text" id="gb-ciudad" maxlength="40" placeholder="Ej: Buenos Aires, AR"></td>
+                        </tr>
+                        <tr>
+                            <td><b>Ícono:</b></td>
+                            <td>
+                                <select id="gb-mood">
+                                    <option value="👾">👾 Marcianito Retro</option>
+                                    <option value="💾">💾 Disquete 3.5"</option>
+                                    <option value="🎸">🎸 Rock Nacional</option>
+                                    <option value="😎">😎 Cool 90s</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td valign="top"><b>Mensaje:</b></td>
+                            <td><textarea id="gb-mensaje" rows="3" maxlength="280" placeholder="Escribí tu saludo acá..."></textarea></td>
+                        </tr>
+                        <tr>
+                            <td colspan="2" align="center">
+                                <input type="submit" class="win95-btn" style="display:inline-block; width:auto; padding:6px 16px;" value="✍️ ¡Firmar mi Guestbook!">
+                            </td>
                         </tr>
                     </table>
-                    <img src="images/rainbow_line.gif" width="100" height="10" alt="---">
+                </form>
+
+                <div id="guestbook-entries" style="margin-top: 10px;"></div>
+
+                <center style="margin: 14px 0;">
+                    <img src="images/welcome.gif" class="pixel-art" width="460" alt="Banner de sitio en construcción">
+                </center>
+
+                <center>
+                    <font color="#FFFF00"><b>🌐 Webring de Sitios Amigos 🌐</b></font><br><br>
+                    <table border="1" cellpadding="6" bgcolor="#06061A">
+                        <tr>
+                            <td><a id="webring-prev" href="gifs.html">&lt;&lt; Anterior</a></td>
+                            <td>[ <a id="webring-random" href="links.html">Sitio Aleatorio</a> ]</td>
+                            <td><a id="webring-next" href="intereses.html">Siguiente &gt;&gt;</a></td>
+                        </tr>
+                    </table>
                 </center>
             </td>
         </tr>
@@ -99,36 +161,39 @@
 
     <br>
 
-    <table border="1" bgcolor="#000000" cellpadding="5" bordercolor="#00FF00">
+    <table border="1" bgcolor="#000000" cellpadding="8" bordercolor="#00FF00">
         <tr>
             <td align="center">
-                <font size="2">Eres el visitante numero:</font><br>
-                <div class="visitor-counter">0001337</div>
+                <font size="2" color="#00FFFF">Eres el visitante número:</font><br>
+                <div class="visitor-counter" id="visitor-counter">0001338</div>
             </td>
         </tr>
     </table>
 
     <br>
-    <img src="images/email.gif" width="50" alt="Mail"><br>
-    <a href="mailto:admin@neocities.org">¡Escribeme un mail!</a>
+    <img src="images/email.gif" class="pixel-art" width="260" alt="Sección de correo en construcción"><br>
+    <a href="mailto:admin@neocities.org">📧 ¡Escríbeme un e-mail!</a>
     <br><br>
 
-    <table border="0">
+    <!-- Botones clásicos 88x31 -->
+    <table border="0" cellpadding="4">
         <tr>
-            <td><img src="images/netscape.gif" width="88" height="31" alt="Best viewed in Netscape Navigator"></td>
-            <td><img src="images/800x600.gif" width="88" height="31" alt="800x600"></td>
-            <td><img src="images/notepad.gif" width="88" height="31" alt="Made with Notepad"></td>
+            <td><img src="images/netscape.gif" width="88" height="31" alt="Netscape Now!"></td>
+            <td><img src="images/800x600.gif" width="88" height="31" alt="GeoCities Style"></td>
+            <td><img src="images/notepad.gif" width="88" height="31" alt="Free Microsoft Internet Explorer"></td>
+            <td><span class="badge-88x31 badge-notepad">HECHO CON<br>BLOC DE NOTAS</span></td>
+            <td><span class="badge-88x31 badge-800x600">MEJOR EN<br>800 x 600</span></td>
+            <td><span class="badge-88x31 badge-html4">HTML 4.0<br>PURO</span></td>
         </tr>
     </table>
 
     <br>
-    <img src="images/under_construction.gif" width="30" alt="Bajo Construccion">
-    <br>
-    <font size="1">Copyright (c) 1998 MI SITIO WEB - Todos los derechos reservados.</font>
+    <font size="1" color="#C0C0C0">
+        Copyright &copy; 1998-2026 GuilleDiPa Web Personal - Todos los derechos reservados.<br>
+        Última actualización: Diciembre 2026 | Sin trackers, sin popups, 100% Web Artesanal.
+    </font>
 </center>
 
-
-
-
+<script src="retro.js"></script>
 </body>
 </html>
