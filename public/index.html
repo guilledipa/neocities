@@ -3,59 +3,76 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GuilleDiPa '98 - Mi Página Personal de Neocities</title>
+    <title>GuilleDiPa '98 - Mi Página Personal en la Web</title>
     <link rel="stylesheet" type="text/css" href="style.css">
 </head>
 <body bgcolor="#000000" text="#FFFF00" link="#00FFFF" vlink="#FF66FF">
 
 <center>
-    <h1 class="rainbow-title blink">¡BIENVENIDOS A MI SITIO PERSONAL!</h1>
+    <h1 class="retro-title blink">¡BIENVENIDOS A MI SITIO PERSONAL!</h1>
 
     <table class="main-frame" border="1" bgcolor="#000000" bordercolor="#808080">
         <tr>
             <td colspan="2">
                 <marquee scrollamount="5">
-                    *** ¡Bienvenidos a GuilleDiPa '98! *** Siéntase como en su casa... *** Conexión recomendada: Módem 56k US Robotics *** ¡No se olvide de firmar el Guestbook! ***
+                    *** ¡Bienvenidos a GuilleDiPa '98! *** Sentite como en tu casa, che... *** Conectado por 0610 a 56k *** ¡No te olvides de firmar el Libro de Visitas! ***
                 </marquee>
             </td>
         </tr>
         <tr>
-            <!-- Sidebar -->
+            <!-- Barra lateral izquierda -->
             <td class="sidebar-cell" valign="top" align="center">
                 <img src="images/torch.gif" class="pixel-art" width="70" alt="Barrera luminosa de sitio en construcción"><br>
                 <font size="4" color="#00FF00"><b>:: MENÚ ::</b></font>
                 <hr class="green-hr">
 
                 <ul class="win95-nav">
-                    <li><a class="win95-btn active" href="index.html">🏠 Inicio</a></li>
-                    <li><a class="win95-btn" href="intereses.html">💾 Mis Intereses</a></li>
-                    <li><a class="win95-btn" href="gifs.html">🖼️ Galería de GIFs</a></li>
-                    <li><a class="win95-btn" href="links.html">🌐 Links &amp; Webring</a></li>
-                    <li><a class="win95-btn" href="#guestbook">📖 Libro de Visitas</a></li>
+                    <li><a class="win95-btn active" href="index.html">[*] Inicio</a></li>
+                    <li><a class="win95-btn" href="intereses.html">[+] Mis Intereses</a></li>
+                    <li><a class="win95-btn" href="gifs.html">[+] Museo de GIFs</a></li>
+                    <li><a class="win95-btn" href="links.html">[+] Links '98</a></li>
+                    <li><a class="win95-btn" href="#guestbook">[+] Libro de Visitas</a></li>
                 </ul>
 
                 <hr class="green-hr">
 
-                <!-- Mini reproductor Winamp -->
+                <!-- Mini reproductor Winamp / SoundBlaster -->
                 <div class="winamp-box">
-                    <div class="winamp-titlebar">WINAMP v1.98 - MIDI</div>
-                    <div class="winamp-screen" id="winamp-status">■ Apretá PLAY para música</div>
-                    <div class="winamp-controls">
-                        <button type="button" class="winamp-btn" id="winamp-play">▶ PLAY</button>
-                        <button type="button" class="winamp-btn" id="winamp-stop">■ STOP</button>
+                    <div class="winamp-titlebar">WINAMP v1.92 - MIDI</div>
+                    <div class="winamp-screen" id="winamp-status">[] Apretá PLAY, che</div>
+                    <select id="winamp-track" class="winamp-select">
+                        <option value="soda">01. Soda Stereo (MIDI)</option>
+                        <option value="doom">02. Doom II E1M1 (MIDI)</option>
+                        <option value="charly">03. Charly García (MIDI)</option>
+                    </select>
+                    <div>
+                        <button type="button" class="winamp-btn" id="winamp-play">&gt; PLAY</button>
+                        <button type="button" class="winamp-btn" id="winamp-stop">[] STOP</button>
                     </div>
                     <div style="margin-top: 5px; font-size: 10px; color: #C0C0C0;">
-                        Archivo original: <a href="audio/music.mid">music.mid</a>
+                        Bajar archivo: <a href="audio/music.mid">music.mid</a>
                     </div>
                 </div>
 
-                <hr class="green-hr">
-
-                <div style="font-size: 11px; color: #00FFFF;">
-                    <b>ESTADO DEL SITIO:</b><br>
-                    Siempre en construcción<br><br>
-                    <img src="images/torch.gif" class="pixel-art" width="60" alt="Obra en curso">
+                <!-- Tarjeta ICQ / mIRC -->
+                <div class="icq-box">
+                    <b>MI ESTADO EN ICQ</b>
+                    <div class="icq-online">UIN: 14829301<br>[*] CONECTADO</div>
+                    <div style="margin-top:4px; font-size:10px;">
+                        mIRC: #argentina<br>
+                        (irc.ciudad.com.ar)
+                    </div>
                 </div>
+
+                <!-- Premio trucho de los 90 -->
+                <div class="award-box">
+                    <b>* PREMIO WEB '98 *</b><br>
+                    Página Más Copada<br>
+                    de Buenos Aires<br>
+                    <font size="1" color="#FFFF00">(Noviembre 1998)</font>
+                </div>
+
+                <img src="images/torch.gif" class="pixel-art" width="60" alt="Obra en curso">
             </td>
 
             <!-- Contenido Principal -->
@@ -65,22 +82,22 @@
                 </center>
 
                 <p>
-                    ¡Hola! Esta es mi página personal en <b>Neocities</b>. La armé artesanalmente como en los mejores años de la Web 1.0, inspirada en el <i>Bloc de Notas de Windows 95</i>. ¡Espero que la pases genial navegándola!
+                    ¡Hola che! Esta es mi página personal en la Web. La armé toda a mano en el <i>Bloc de Notas de Windows 95</i> mientras esperaba que bajen los MP3s por la línea de teléfono. ¡Ojalá te cope!
                 </p>
                 <p>
-                    <font color="#00FFFF"><b>Nota técnica:</b></font> Optimizada para una resolución de <b>800×600</b> (256 colores) y pensada para disfrutarla en <i>Netscape Navigator 4.0</i> o <i>Internet Explorer 4</i>.
+                    <font color="#00FFFF"><b>Dato técnico:</b></font> Este sitio está pensado para una resolución de <b>800×600</b> (256 colores) y se ve de diez en <i>Netscape Communicator 4.0</i> o <i>Internet Explorer 4</i>.
                 </p>
 
                 <div class="retro-box">
-                    <font color="#00FF00"><b>⚡ NOVEDADES (WHAT'S NEW!):</b></font><br>
-                    <span class="new-badge">NEW!</span> ¡Agregamos reproductor estilo Winamp sin descargas molestas!<br>
-                    <span class="new-badge">NEW!</span> Nueva <a href="gifs.html">Galería de GIFs</a> con fondo mármol clásico y <a href="links.html">Directorio de Links</a>.<br>
-                    <span class="new-badge">NEW!</span> El Libro de Visitas ahora guarda tu firma en la página.
+                    <font color="#00FF00"><b>:: NOVEDADES (WHAT'S NEW!) ::</b></font><br>
+                    <span class="new-badge">NUEVO!</span> ¡Sumamos 3 temazos MIDI en el Winamp (Soda, Doom II y Charly)!<br>
+                    <span class="new-badge">NUEVO!</span> Fijate el <a href="gifs.html">Museo de GIFs</a> con fondo mármol y los <a href="links.html">Links de 1998</a>.<br>
+                    <span class="new-badge">NUEVO!</span> ¡Votá en la encuesta de módems y dejá tu firma abajo!
                 </div>
 
                 <center>
                     <img src="images/baby.gif" class="pixel-art" width="150" alt="Bebé bailarín 3D de los 90"><br>
-                    <font size="2" color="#FFFF00"><i>¡Miren al bebé bailarín! (Ooga-Chaka.gif)</i></font>
+                    <font size="2" color="#FFFF00"><i>¡Mirá al bebé bailarín, qué groso! (Ooga-Chaka.gif)</i></font>
                 </center>
 
                 <center style="margin: 14px 0;">
@@ -88,42 +105,68 @@
                 </center>
 
                 <a name="intereses"></a>
-                <h2>MIS INTERESES PRINCIPALES</h2>
+                <h2>MIS INTERESES</h2>
                 <ul>
-                    <li>Programar en <b>HTML 4.0</b> puro (tablas anidadas y sin frameworks raros)</li>
-                    <li>Explorar la <b>Superautopista de la Información</b> con música de fondo</li>
-                    <li>Coleccionar <b>GIFs animados</b> de construcción, llamas y marcianitos</li>
-                    <li>Escuchar <b>Soda Stereo</b> en formato MIDI con tarjeta SoundBlaster 16</li>
-                    <li>Jugar al <b>Doom II</b> en red por módem de 56k (¡no atiendan el teléfono!)</li>
+                    <li>Armar páginas en <b>HTML 4.0</b> puro (tablas con borde gris y nada de pavadas raras)</li>
+                    <li>Navegar por la <b>Superautopista de la Información</b> con tarifa reducida después de las 22hs</li>
+                    <li>Coleccionar <b>GIFs animados</b> de obras en construcción y muñequitos 3D</li>
+                    <li>Escuchar <b>Soda Stereo</b> y rock nacional en MIDI por la SoundBlaster 16</li>
+                    <li>Viciar al <b>Doom II</b> por módem con los pibes (¡no levanten el tubo que se corta!)</li>
                 </ul>
                 <p align="right">
-                    <a href="intereses.html"><b>👉 Ver la lista completa en Mis Intereses &gt;&gt;</b></a>
+                    <a href="intereses.html"><b>&gt;&gt; Mirá mi compu y todos mis vicios acá</b></a>
                 </p>
 
-                <hr class="retro-hr">
+                <center style="margin: 12px 0;">
+                    <img src="images/rainbow_line.gif" class="pixel-art" width="440" alt="Separador de construcción">
+                </center>
+
+                <!-- Encuesta de la Semana -->
+                <h2>ENCUESTA DE LA SEMANA</h2>
+                <table class="poll-table" border="1" cellpadding="8" cellspacing="2">
+                    <tr>
+                        <td width="50%" valign="top">
+                            <form id="retro-poll-form">
+                                <b>¿Con qué te conectás a Internet?</b><br><br>
+                                <label><input type="radio" name="conexion" value="56k"> Módem 56k (0610)</label><br>
+                                <label><input type="radio" name="conexion" value="33k"> Módem 28.8k / 33.6k</label><br>
+                                <label><input type="radio" name="conexion" value="ciber"> Locutorio / Ciber</label><br>
+                                <label><input type="radio" name="conexion" value="facu"> Desde la facu / laburo</label><br><br>
+                                <input type="submit" class="win95-btn" style="display:inline-block; width:auto; padding:4px 14px;" value="¡Votá!">
+                            </form>
+                        </td>
+                        <td width="50%" valign="top">
+                            <div id="retro-poll-results">Cargando resultados...</div>
+                        </td>
+                    </tr>
+                </table>
+
+                <center style="margin: 14px 0;">
+                    <img src="images/rainbow_line.gif" class="pixel-art" width="440" alt="Separador de construcción">
+                </center>
 
                 <a name="guestbook"></a>
                 <h2>LIBRO DE VISITAS (GUESTBOOK)</h2>
-                <p><font size="2">¡Dejá tu firma antes de desconectar el módem! Se guarda en tu navegador.</font></p>
+                <p><font size="2">¡Dejá tu firma antes de desconectar el módem, che!</font></p>
 
                 <form id="guestbook-form" class="guestbook-form">
                     <table cellpadding="6" cellspacing="2">
                         <tr>
-                            <td width="110"><b>Nombre / Nick:</b></td>
+                            <td width="115"><b>Nombre / Nick:</b></td>
                             <td><input type="text" id="gb-nombre" maxlength="40" placeholder="Ej: cyber_gaucho98"></td>
                         </tr>
                         <tr>
-                            <td><b>Ciudad / País:</b></td>
-                            <td><input type="text" id="gb-ciudad" maxlength="40" placeholder="Ej: Buenos Aires, AR"></td>
+                            <td><b>Barrio / Ciudad:</b></td>
+                            <td><input type="text" id="gb-ciudad" maxlength="40" placeholder="Ej: Almagro, Buenos Aires"></td>
                         </tr>
                         <tr>
-                            <td><b>Ícono:</b></td>
+                            <td><b>Emoticón:</b></td>
                             <td>
                                 <select id="gb-mood">
-                                    <option value="👾">👾 Marcianito Retro</option>
-                                    <option value="💾">💾 Disquete 3.5"</option>
-                                    <option value="🎸">🎸 Rock Nacional</option>
-                                    <option value="😎">😎 Cool 90s</option>
+                                    <option value=":-)">:-) Re contento</option>
+                                    <option value="8-)">8-) Re groso</option>
+                                    <option value=":-D">:-D Cague de risa</option>
+                                    <option value=";-P">;-P Guiño noventoso</option>
                                 </select>
                             </td>
                         </tr>
@@ -133,7 +176,7 @@
                         </tr>
                         <tr>
                             <td colspan="2" align="center">
-                                <input type="submit" class="win95-btn" style="display:inline-block; width:auto; padding:6px 16px;" value="✍️ ¡Firmar mi Guestbook!">
+                                <input type="submit" class="win95-btn" style="display:inline-block; width:auto; padding:6px 16px;" value="¡Firmar el Libro de Visitas!">
                             </td>
                         </tr>
                     </table>
@@ -146,8 +189,8 @@
                 </center>
 
                 <center>
-                    <font color="#FFFF00"><b>🌐 Webring de Sitios Amigos 🌐</b></font><br><br>
-                    <table border="1" cellpadding="6" bgcolor="#06061A">
+                    <font color="#FFFF00"><b>:: Webring de Sitios Amigos ::</b></font><br><br>
+                    <table border="1" cellpadding="6" bgcolor="#000020">
                         <tr>
                             <td><a id="webring-prev" href="gifs.html">&lt;&lt; Anterior</a></td>
                             <td>[ <a id="webring-random" href="links.html">Sitio Aleatorio</a> ]</td>
@@ -161,10 +204,21 @@
 
     <br>
 
+    <!-- Barra de navegación clásica en texto -->
+    <font size="2">
+        [ <a href="index.html">Inicio</a> |
+        <a href="intereses.html">Mis Intereses</a> |
+        <a href="gifs.html">Museo de GIFs</a> |
+        <a href="links.html">Links '98</a> |
+        <a href="#guestbook">Libro de Visitas</a> ]
+    </font>
+
+    <br><br>
+
     <table border="1" bgcolor="#000000" cellpadding="8" bordercolor="#00FF00">
         <tr>
             <td align="center">
-                <font size="2" color="#00FFFF">Eres el visitante número:</font><br>
+                <font size="2" color="#00FFFF">Sos el visitante número:</font><br>
                 <div class="visitor-counter" id="visitor-counter">0001338</div>
             </td>
         </tr>
@@ -172,7 +226,7 @@
 
     <br>
     <img src="images/email.gif" class="pixel-art" width="260" alt="Sección de correo en construcción"><br>
-    <a href="mailto:admin@neocities.org">📧 ¡Escríbeme un e-mail!</a>
+    <a href="mailto:admin@neocities.org">[!] ¡Mandame un mail!</a>
     <br><br>
 
     <!-- Botones clásicos 88x31 -->
@@ -184,13 +238,14 @@
             <td><span class="badge-88x31 badge-notepad">HECHO CON<br>BLOC DE NOTAS</span></td>
             <td><span class="badge-88x31 badge-800x600">MEJOR EN<br>800 x 600</span></td>
             <td><span class="badge-88x31 badge-html4">HTML 4.0<br>PURO</span></td>
+            <td><span class="badge-88x31 badge-norton">LIBRE VIRUS<br>NORTON 4.0</span></td>
         </tr>
     </table>
 
     <br>
     <font size="1" color="#C0C0C0">
-        Copyright &copy; 1998-2026 GuilleDiPa Web Personal - Todos los derechos reservados.<br>
-        Última actualización: Diciembre 2026 | Sin trackers, sin popups, 100% Web Artesanal.
+        Copyright (c) 1998 GuilleDiPa - Buenos Aires, Argentina. Todos los derechos reservados.<br>
+        Última actualización: 14 de Noviembre de 1998 | Optimizado para módem 56k.
     </font>
 </center>
 
