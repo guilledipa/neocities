@@ -1,0 +1,224 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html lang="es">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kit de Software '98 (Estilo TUCOWS) - GuilleDiPa '98</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body bgcolor="#000000" text="#FFFF00" link="#00FFFF" vlink="#FF66FF">
+
+<center>
+    <h1 class="retro-title">KIT DE SOFTWARE '98 (TUCOWS)</h1>
+
+    <table class="main-frame" border="1" bgcolor="#000000" bordercolor="#808080">
+        <tr>
+            <td colspan="2">
+                <marquee scrollamount="5">
+                    *** Los programas obligatorios apenas formateás Windows 95/98 *** Calificados con las Vaquitas de TUCOWS *** ICQ, Winamp, mIRC, WinZip, GetRight y más ***
+                </marquee>
+            </td>
+        </tr>
+        <tr>
+            <td class="sidebar-cell" valign="top" align="center">
+                <img src="images/torch.gif" class="pixel-art" width="70" alt="Obra en curso"><br>
+                <font size="4" color="#00FF00"><b>:: MENÚ ::</b></font>
+                <hr class="green-hr">
+
+                <ul class="win95-nav">
+                    <li><a class="win95-btn" href="index.html">[*] Inicio</a></li>
+                    <li><a class="win95-btn" href="intereses.html">[+] Mis Intereses</a></li>
+                    <li><a class="win95-btn active" href="software.html">[+] Software '98</a></li>
+                    <li><a class="win95-btn" href="descargas.html">[+] Descargas y Trucos</a></li>
+                    <li><a class="win95-btn" href="bitacora.html">[+] Bitácora '98</a></li>
+                    <li><a class="win95-btn" href="chat.html">[+] Chat mIRC #argentina</a></li>
+                    <li><a class="win95-btn" href="juegos.html">[+] Juegos &amp; LAN '98</a></li>
+                    <li><a class="win95-btn" href="gifs.html">[+] Museo de GIFs</a></li>
+                    <li><a class="win95-btn" href="links.html">[+] Links '98</a></li>
+                    <li><a class="win95-btn" href="index.html#guestbook">[+] Libro de Visitas</a></li>
+                    <li><a class="win95-btn" href="frames.html" target="_top">[&gt;] Modo Marcos (Frames)</a></li>
+                    <li><a class="win95-btn" href="entrada.html">[&gt;] Puerta de Entrada</a></li>
+                </ul>
+
+                <hr class="green-hr">
+
+                <div class="winamp-box">
+                    <div class="winamp-titlebar">WINAMP v1.92 - MIDI</div>
+                    <div class="winamp-screen" id="winamp-status">[] Apretá PLAY, che</div>
+                    <div class="winamp-eq" id="winamp-eq">[__________]</div>
+                    <select id="winamp-track" class="winamp-select">
+                        <option value="soda">01. Soda Stereo (MIDI)</option>
+                        <option value="doom">02. Doom II E1M1 (MIDI)</option>
+                        <option value="charly">03. Charly García (MIDI)</option>
+                    </select>
+                    <div>
+                        <button type="button" class="winamp-btn" id="winamp-play">&gt; PLAY</button>
+                        <button type="button" class="winamp-btn" id="winamp-stop">[] STOP</button>
+                    </div>
+                    <div style="margin-top: 5px; font-size: 10px; color: #C0C0C0;">
+                        Bajar MIDI: <a id="winamp-download" href="audio/soda_ligera.mid">soda_ligera.mid</a>
+                    </div>
+                </div>
+
+                <div class="win95-box">
+                    <div class="win95-box-title">ACCESO TELEFÓNICO 0610</div>
+                    <div class="modem-screen">
+                        <div id="modem-status">[*] EN LINEA (0610)</div>
+                        <div id="modem-speed" style="color:#00FF00;">49.333 bps (56k)</div>
+                    </div>
+                    <button type="button" class="winamp-btn" id="modem-connect-btn">Reconectar 0610</button>
+                </div>
+
+                <div class="win95-box">
+                    <div class="win95-box-title">RELOJ Y PAPEL TAPIZ</div>
+                    <div class="modem-screen" style="text-align:center;">
+                        <div id="clock-98" style="color:#FFFF00;">--/--/1998 --:--:--</div>
+                        <div id="tarifa-98" style="font-size:9px; margin-top:2px;">Cargando tarifa...</div>
+                    </div>
+                    <select id="wallpaper-select" class="winamp-select" style="margin-top:4px; margin-bottom:4px;">
+                        <option value="stars">Estrellas GeoCities</option>
+                        <option value="marble">Mármol Gris</option>
+                        <option value="grid">Grilla Azul '98</option>
+                        <option value="bricks">Ladrillos Clásicos</option>
+                    </select>
+                    <button type="button" class="winamp-btn" id="stars-toggle">Estrellitas: ON</button>
+                    <button type="button" class="winamp-btn" id="fav-btn" style="margin-top:3px;">[+] Favoritos</button>
+                </div>
+
+                <div class="win95-box">
+                    <div class="win95-box-title">MI ESTADO EN ICQ</div>
+                    <img src="images/icq_flower.gif" width="32" height="32" border="0" alt="Flor de ICQ">
+                    <img src="images/badge_icq.gif" width="88" height="31" border="0" alt="ICQ 98a #14829301">
+                    <div class="icq-online" id="icq-status-box">UIN: 14829301<br>[*] CONECTADO</div>
+                    <button type="button" class="winamp-btn" id="icq-uhoh-btn" style="margin-top:4px;">Probar "Uh-oh!"</button>
+                </div>
+
+                <div class="win95-box">
+                    <div class="win95-box-title">SISTEMA WINDOWS 95</div>
+                    <button type="button" class="winamp-btn bsod-trigger" style="background-color:#AA0000; color:#FFFFFF;">[!] NO TOCAR</button>
+                </div>
+            </td>
+
+            <td class="content-cell" valign="top">
+                <table border="0" cellpadding="4" width="100%">
+                    <tr>
+                        <td>
+                            <img src="images/earth_spin.gif" width="32" height="32" align="absmiddle" alt="Planeta girando">
+                            <font size="5" color="#00FF00"><b>:: KIT DE SUPERVIVENCIA 1998 ::</b></font>
+                        </td>
+                        <td align="right">
+                            <img src="images/badge_tucows.gif" width="88" height="31" border="0" alt="5 Vaquitas TUCOWS">
+                        </td>
+                    </tr>
+                </table>
+
+                <p>
+                    ¿Acabás de instalar <b>Windows 98</b> o formateaste el Quantum Fireball? Esta es la lista oficial de programas que no pueden faltar en tu máquina para bajar cosas por el 0610, chatear y escuchar música.
+                </p>
+
+                <table border="1" cellpadding="8" cellspacing="2" width="100%" bgcolor="#000020">
+                    <tr bgcolor="#000080">
+                        <td width="50" align="center"><font color="#FFFFFF"><b>Ícono</b></font></td>
+                        <td><font color="#FFFFFF"><b>Programa &amp; Descripción</b></font></td>
+                        <td width="135" align="center"><font color="#FFFFFF"><b>Calificación TUCOWS</b></font></td>
+                    </tr>
+                    <tr>
+                        <td align="center"><img src="images/icq_flower.gif" width="32" height="32" alt="ICQ 98a"></td>
+                        <td>
+                            <b>ICQ 98a (Mirabilis)</b> <img src="images/hot_blink.gif" width="36" height="15" align="absmiddle" alt="HOT"><br>
+                            <font size="2">El rey absoluto de la mensajería. Te aprendías tu número de 8 dígitos de memoria y saltabas de la silla con cada <i>"Uh-oh!"</i>.</font>
+                        </td>
+                        <td align="center">
+                            <img src="images/cow_tucows.gif" width="24" height="20" alt="Vaca"><img src="images/cow_tucows.gif" width="24" height="20" alt="Vaca"><img src="images/cow_tucows.gif" width="24" height="20" alt="Vaca"><img src="images/cow_tucows.gif" width="24" height="20" alt="Vaca"><img src="images/cow_tucows.gif" width="24" height="20" alt="Vaca"><br>
+                            <font size="1" color="#00FF00">5 Vaquitas</font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td align="center"><img src="images/icon_winamp.gif" width="32" height="32" alt="Winamp"></td>
+                        <td>
+                            <b>Winamp 1.92 (Nullsoft)</b> <img src="images/hot_blink.gif" width="36" height="15" align="absmiddle" alt="HOT"><br>
+                            <font size="2">Reproductor de MP3 y MIDI con ecualizador, skins intercambiables y el famoso saludo de la llama.</font>
+                        </td>
+                        <td align="center">
+                            <img src="images/cow_tucows.gif" width="24" height="20" alt="Vaca"><img src="images/cow_tucows.gif" width="24" height="20" alt="Vaca"><img src="images/cow_tucows.gif" width="24" height="20" alt="Vaca"><img src="images/cow_tucows.gif" width="24" height="20" alt="Vaca"><img src="images/cow_tucows.gif" width="24" height="20" alt="Vaca"><br>
+                            <font size="1" color="#00FF00">5 Vaquitas</font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td align="center"><img src="images/icon_mirc.gif" width="32" height="32" alt="mIRC"></td>
+                        <td>
+                            <b>mIRC 5.4 (Khaled Mardam-Bey)</b><br>
+                            <font size="2">Obligatorio para conectarse a <code>irc.ciudad.com.ar</code>, entrar a <code>#argentina</code> y pasar MP3s por DCC Send. <a href="chat.html">&gt;&gt; Probalo acá</a></font>
+                        </td>
+                        <td align="center">
+                            <img src="images/cow_tucows.gif" width="24" height="20" alt="Vaca"><img src="images/cow_tucows.gif" width="24" height="20" alt="Vaca"><img src="images/cow_tucows.gif" width="24" height="20" alt="Vaca"><img src="images/cow_tucows.gif" width="24" height="20" alt="Vaca"><img src="images/cow_tucows.gif" width="24" height="20" alt="Vaca"><br>
+                            <font size="1" color="#00FF00">5 Vaquitas</font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td align="center"><img src="images/icon_winzip.gif" width="32" height="32" alt="WinZip"></td>
+                        <td>
+                            <b>WinZip 7.0 &amp; ARJ</b><br>
+                            <font size="2">Para abrir los ZIPs bajados del ciber y usar <code>arj a -v1440</code> para partir un juego en 12 disquetes de 3.5".</font>
+                        </td>
+                        <td align="center">
+                            <img src="images/cow_tucows.gif" width="24" height="20" alt="Vaca"><img src="images/cow_tucows.gif" width="24" height="20" alt="Vaca"><img src="images/cow_tucows.gif" width="24" height="20" alt="Vaca"><img src="images/cow_tucows.gif" width="24" height="20" alt="Vaca"><img src="images/cow_tucows.gif" width="24" height="20" alt="Vaca"><br>
+                            <font size="1" color="#00FF00">5 Vaquitas</font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td align="center"><img src="images/icon_getright.gif" width="32" height="32" alt="GetRight"></td>
+                        <td>
+                            <b>GetRight 3.2 (Gestor de Descargas)</b><br>
+                            <font size="2">El salvavidas del módem 56k: te permitía pausar y reanudar una descarga si alguien levantaba el tubo en tu casa.</font>
+                        </td>
+                        <td align="center">
+                            <img src="images/cow_tucows.gif" width="24" height="20" alt="Vaca"><img src="images/cow_tucows.gif" width="24" height="20" alt="Vaca"><img src="images/cow_tucows.gif" width="24" height="20" alt="Vaca"><img src="images/cow_tucows.gif" width="24" height="20" alt="Vaca"><img src="images/cow_tucows.gif" width="24" height="20" alt="Vaca"><br>
+                            <font size="1" color="#00FF00">5 Vaquitas</font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td align="center"><img src="images/icon_realplayer.gif" width="32" height="32" alt="RealPlayer"></td>
+                        <td>
+                            <b>RealPlayer G2</b><br>
+                            <font size="2">Buffering eterno al 12% para escuchar la Rock &amp; Pop o ver trailers de 160×120 píxeles en formato <code>.rm</code>.</font>
+                        </td>
+                        <td align="center">
+                            <img src="images/cow_tucows.gif" width="24" height="20" alt="Vaca"><img src="images/cow_tucows.gif" width="24" height="20" alt="Vaca"><img src="images/cow_tucows.gif" width="24" height="20" alt="Vaca"><img src="images/cow_tucows.gif" width="24" height="20" alt="Vaca"><br>
+                            <font size="1" color="#FFFF00">4 Vaquitas</font>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td align="center"><img src="images/netscape.gif" width="44" height="16" alt="Netscape"><br><br><img src="images/badge_shockwave.gif" width="44" height="16" alt="Shockwave"></td>
+                        <td>
+                            <b>Netscape Communicator 4.04 + Shockwave</b><br>
+                            <font size="2">El navegador de los verdaderos conocedores (con &lt;BLINK&gt; real y plugin de Shockwave para animaciones).</font>
+                        </td>
+                        <td align="center">
+                            <img src="images/cow_tucows.gif" width="24" height="20" alt="Vaca"><img src="images/cow_tucows.gif" width="24" height="20" alt="Vaca"><img src="images/cow_tucows.gif" width="24" height="20" alt="Vaca"><img src="images/cow_tucows.gif" width="24" height="20" alt="Vaca"><br>
+                            <font size="1" color="#FFFF00">4 Vaquitas</font>
+                        </td>
+                    </tr>
+                </table>
+
+                <center style="margin: 14px 0;">
+                    <img src="images/fire_bar.gif" class="pixel-art" width="440" height="14" alt="Separador animado">
+                </center>
+
+                <div class="retro-box">
+                    <img src="images/pc_98.gif" width="32" height="32" align="left" style="margin-right:10px;" alt="PC 98">
+                    <font color="#00FF00"><b>:: TIP DE DISQUETE 1998 ::</b></font><br>
+                    Si te falla el primer disquete de un <code>ARJ</code> de 10 discos porque se rayó en la mochila, ¡cagaste! Siempre copiá el último archivo primero para probar.
+                </div>
+
+                <p align="center" style="margin-top: 16px;">
+                    <a class="win95-btn" style="display:inline-block; padding:6px 18px;" href="index.html">&lt;&lt; Volver al Inicio</a>
+                </p>
+            </td>
+        </tr>
+    </table>
+</center>
+
+<script src="retro.js"></script>
+</body>
+</html>

@@ -1,5 +1,6 @@
 /* ==========================================================================
    guilledipa.neocities.org - Hoja de Estilo Clásica (1998)
+   Solo polyfills mínimos para navegadores actuales (sin CSS moderno)
    ========================================================================== */
 
 body {
@@ -13,10 +14,30 @@ body {
     margin: 16px;
 }
 
-/* Tema alternativo fondo mármol (para el Museo de GIFs) */
+/* Temas / Papel Tapiz elegibles por el usuario */
+body.wp-stars {
+    background-image: url('images/bg_stars.gif');
+    background-color: #000000;
+}
+
+body.wp-grid {
+    background-image: url('images/bg_grid.gif');
+    background-color: #001438;
+}
+
+body.wp-bricks {
+    background-image: url('images/bg_bricks.gif');
+    background-color: #181010;
+}
+
+body.wp-marble,
 body.marble-theme {
     background-image: url('images/marble.gif');
     background-color: #DCDCDC;
+}
+
+/* Tema claro de texto solo para Museo de GIFs en mármol */
+body.marble-theme {
     color: #000080;
     font-family: "Times New Roman", Times, Georgia, serif;
 }
@@ -33,6 +54,20 @@ body.marble-theme h1,
 body.marble-theme h2,
 body.marble-theme h3 {
     color: #800000;
+}
+
+/* Cuando se carga dentro del frame "contenido" de frames.html */
+body.in-frame {
+    margin: 10px;
+}
+
+body.in-frame .sidebar-cell {
+    display: none;
+}
+
+body.in-frame .retro-title {
+    font-size: 22px;
+    margin: 2px 0 8px 0;
 }
 
 /* Enlaces clásicos legibles sobre fondo negro */
@@ -87,7 +122,7 @@ marquee {
 }
 
 .sidebar-cell {
-    width: 190px;
+    width: 195px;
     background-color: #000020;
     vertical-align: top;
 }
@@ -123,7 +158,7 @@ marquee {
     background-color: #C0C0C0;
     color: #000000 !important;
     font-family: "MS Sans Serif", Tahoma, Arial, sans-serif;
-    font-size: 13px;
+    font-size: 12px;
     font-weight: bold;
     text-decoration: none !important;
     text-align: center;
@@ -179,6 +214,18 @@ img.pixel-art {
     height: auto;
 }
 
+/* Contenedor del escritorio clickeable (<map> 460x250 exacto) */
+.desk-wrap {
+    overflow-x: auto;
+    text-align: center;
+    margin: 10px 0;
+}
+
+.desk-wrap img {
+    image-rendering: pixelated;
+    border: 2px ridge #00FFFF;
+}
+
 /* Cajas estilo panel de la época */
 .retro-box {
     background-color: #000033;
@@ -188,25 +235,50 @@ img.pixel-art {
     text-align: left;
 }
 
+.altavista-box {
+    background-color: #FFFFFF;
+    color: #000000;
+    border: 3px ridge #000080;
+    padding: 10px 12px;
+    margin: 12px 0;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: left;
+}
+
+.altavista-box a:link {
+    color: #0000EE;
+}
+
+.altavista-box a:visited {
+    color: #551A8B;
+}
+
+.diary-entry {
+    background-color: #040418;
+    border: 2px ridge #C0C0C0;
+    padding: 10px 12px;
+    margin: 12px 0;
+    text-align: left;
+}
+
+.diary-date {
+    background-color: #000080;
+    color: #FFFF00;
+    font-family: "Courier New", Courier, monospace;
+    font-weight: bold;
+    font-size: 13px;
+    padding: 3px 6px;
+    border: 1px solid #00FFFF;
+    margin-bottom: 8px;
+}
+
 .award-box {
     background-color: #1A1200;
     border: 3px ridge #FFD700;
     padding: 8px 10px;
     margin: 12px 0;
     color: #FFD700;
-    font-size: 13px;
-}
-
-.new-badge {
-    display: inline-block;
-    background-color: #FF0000;
-    color: #FFFF00;
-    font-family: Arial, sans-serif;
-    font-size: 10px;
-    font-weight: bold;
-    padding: 1px 4px;
-    border: 1px solid #FFFF00;
-    margin-right: 4px;
+    font-size: 12px;
 }
 
 /* Mini Reproductor estilo Winamp / SoundBlaster */
@@ -239,9 +311,20 @@ img.pixel-art {
     padding: 4px 5px;
     font-size: 11px;
     color: #00FF00;
-    margin-bottom: 5px;
+    margin-bottom: 4px;
     white-space: nowrap;
     overflow: hidden;
+}
+
+.winamp-eq {
+    background-color: #000000;
+    border: 1px inset #404858;
+    padding: 2px 5px;
+    font-size: 11px;
+    letter-spacing: 1px;
+    color: #00FF00;
+    margin-bottom: 5px;
+    text-align: center;
 }
 
 .winamp-select {
@@ -276,8 +359,8 @@ img.pixel-art {
     border-bottom: 2px solid #FFFFFF;
 }
 
-/* Caja ICQ */
-.icq-box {
+/* Ventanita Windows 95 genérica (Módem 0610, ICQ, Reloj) */
+.win95-box {
     background-color: #C0C0C0;
     color: #000000;
     border-top: 2px solid #FFFFFF;
@@ -291,14 +374,35 @@ img.pixel-art {
     text-align: center;
 }
 
+.win95-box-title {
+    background-color: #000080;
+    color: #FFFFFF;
+    font-weight: bold;
+    font-size: 10px;
+    padding: 2px 4px;
+    margin-bottom: 4px;
+    text-align: left;
+}
+
 .icq-online {
     background-color: #000000;
     color: #00FF00;
     font-family: "Courier New", Courier, monospace;
     font-weight: bold;
-    padding: 2px 4px;
+    padding: 3px 4px;
     margin-top: 3px;
     border: 1px inset #808080;
+}
+
+.modem-screen {
+    background-color: #000000;
+    color: #00FFFF;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 10px;
+    padding: 4px;
+    margin: 4px 0;
+    border: 2px inset #808080;
+    text-align: left;
 }
 
 /* Contador de visitas LED */
@@ -314,7 +418,7 @@ img.pixel-art {
     display: inline-block;
 }
 
-/* Formularios Guestbook y Encuesta */
+/* Formularios Guestbook, Encuesta y Código de Banner */
 .guestbook-form table,
 .poll-table {
     width: 100%;
@@ -324,13 +428,14 @@ img.pixel-art {
 
 .guestbook-form input[type="text"],
 .guestbook-form select,
-.guestbook-form textarea {
+.guestbook-form textarea,
+.code-snippet {
     background-color: #FFFFFF;
     color: #000000;
     font-family: "Courier New", Courier, monospace;
-    font-size: 13px;
+    font-size: 12px;
     border: 2px inset #808080;
-    padding: 3px 4px;
+    padding: 4px;
     width: 96%;
 }
 
@@ -350,41 +455,161 @@ img.pixel-art {
     margin-bottom: 4px;
 }
 
-/* Botones 88x31 hechos en CSS estilo HTML 4 */
-.badge-88x31 {
-    display: inline-block;
-    width: 88px;
-    height: 31px;
+/* Trucos / ASCII */
+.cheat-pre {
+    background-color: #000000;
+    color: #00FF00;
+    border: 2px inset #808080;
+    padding: 8px 10px;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 12px;
+    text-align: left;
+    overflow-x: auto;
+}
+
+/* Ventana mIRC 5.4 */
+.mirc-window {
+    background-color: #C0C0C0;
     border-top: 2px solid #FFFFFF;
     border-left: 2px solid #FFFFFF;
     border-right: 2px solid #404040;
     border-bottom: 2px solid #404040;
-    font-family: Verdana, Arial, sans-serif;
-    font-size: 9px;
-    font-weight: bold;
-    line-height: 1.15;
-    text-align: center;
-    padding-top: 3px;
-    text-decoration: none !important;
-    vertical-align: middle;
+    padding: 4px;
+    color: #000000;
+    text-align: left;
 }
 
-.badge-notepad {
+.mirc-titlebar {
     background-color: #000080;
-    color: #FFFFFF !important;
+    color: #FFFFFF;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 3px 6px;
+    margin-bottom: 4px;
 }
 
-.badge-html4 {
+.mirc-log {
+    height: 260px;
+    overflow-y: auto;
+    padding: 6px;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 12px;
+    line-height: 1.35;
+    color: #000000;
+    background-color: #FFFFFF;
+}
+
+.mirc-users {
+    height: 260px;
+    overflow-y: auto;
+    padding: 6px;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 11px;
+    color: #000000;
+    background-color: #FFFFFF;
+}
+
+/* Buscaminas Windows 95 */
+.mines-window {
+    display: inline-block;
     background-color: #C0C0C0;
-    color: #000000 !important;
+    border-top: 3px solid #FFFFFF;
+    border-left: 3px solid #FFFFFF;
+    border-right: 3px solid #404040;
+    border-bottom: 3px solid #404040;
+    padding: 8px;
+    color: #000000;
+    text-align: center;
 }
 
-.badge-800x600 {
-    background-color: #004000;
-    color: #00FF00 !important;
+.mines-led {
+    background-color: #000000;
+    color: #FF0000;
+    font-family: "Courier New", Courier, monospace;
+    font-weight: bold;
+    font-size: 20px;
+    padding: 2px 6px;
+    border: 2px inset #808080;
+    display: inline-block;
 }
 
-.badge-norton {
-    background-color: #FFFF00;
-    color: #000000 !important;
+.mines-board {
+    border: 3px inset #808080;
+    background-color: #C0C0C0;
+    margin: 0 auto;
+}
+
+.mine-cell {
+    width: 24px;
+    height: 24px;
+    padding: 0;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 13px;
+    font-weight: bold;
+    text-align: center;
+    vertical-align: middle;
+    background-color: #C0C0C0;
+    color: #000000;
+    border-top: 2px solid #FFFFFF;
+    border-left: 2px solid #FFFFFF;
+    border-right: 2px solid #404040;
+    border-bottom: 2px solid #404040;
+    cursor: pointer;
+}
+
+.mine-cell.mine-open {
+    background-color: #BDBDBD;
+    border: 1px solid #808080;
+    cursor: default;
+}
+
+.mine-cell.mine-boom {
+    background-color: #FF0000;
+    color: #000000;
+    border: 1px solid #808080;
+}
+
+/* Estrellitas siguiendo el puntero (Dynamic Drive '98) */
+.retro-sparkle {
+    position: absolute;
+    pointer-events: none;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 15px;
+    font-weight: bold;
+    z-index: 9999;
+    user-select: none;
+}
+
+/* Pantallazo Azul de Windows 95 (BSOD Easter Egg) */
+.bsod-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #0000AA;
+    color: #FFFFFF;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 15px;
+    line-height: 1.45;
+    padding: 40px 24px;
+    z-index: 99999;
+    text-align: center;
+    cursor: pointer;
+}
+
+.bsod-title {
+    background-color: #AAAAAA;
+    color: #0000AA;
+    font-weight: bold;
+    padding: 2px 10px;
+    display: inline-block;
+    margin-bottom: 24px;
+}
+
+.bsod-body {
+    max-width: 680px;
+    margin: 0 auto;
+    text-align: left;
 }

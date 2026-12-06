@@ -1,0 +1,271 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html lang="es">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juegos &amp; Arena LAN '98 - GuilleDiPa '98</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body bgcolor="#000000" text="#FFFF00" link="#00FFFF" vlink="#FF66FF">
+
+<center>
+    <h1 class="retro-title">SALA DE VICIOS &amp; LAN PARTY</h1>
+
+    <table class="main-frame" border="1" bgcolor="#000000" bordercolor="#808080">
+        <tr>
+            <td colspan="2">
+                <marquee scrollamount="5">
+                    *** Arena Competitiva de Ciber y LAN *** Quake III Arena, StarCraft, Warcraft I/II/III, C&amp;C Red Alert, Doom y Wolfenstein 3D *** ¡Llevá tu Pentium II! ***
+                </marquee>
+            </td>
+        </tr>
+        <tr>
+            <td class="sidebar-cell" valign="top" align="center">
+                <img src="images/torch.gif" class="pixel-art" width="70" alt="Obra en curso"><br>
+                <font size="4" color="#00FF00"><b>:: MENÚ ::</b></font>
+                <hr class="green-hr">
+
+                <ul class="win95-nav">
+                    <li><a class="win95-btn" href="index.html">[*] Inicio</a></li>
+                    <li><a class="win95-btn" href="intereses.html">[+] Mis Intereses</a></li>
+                    <li><a class="win95-btn" href="software.html">[+] Software '98</a></li>
+                    <li><a class="win95-btn" href="descargas.html">[+] Descargas y Trucos</a></li>
+                    <li><a class="win95-btn" href="bitacora.html">[+] Bitácora '98</a></li>
+                    <li><a class="win95-btn" href="chat.html">[+] Chat mIRC #argentina</a></li>
+                    <li><a class="win95-btn active" href="juegos.html">[+] Juegos &amp; LAN '98</a></li>
+                    <li><a class="win95-btn" href="gifs.html">[+] Museo de GIFs</a></li>
+                    <li><a class="win95-btn" href="links.html">[+] Links '98</a></li>
+                    <li><a class="win95-btn" href="index.html#guestbook">[+] Libro de Visitas</a></li>
+                    <li><a class="win95-btn" href="frames.html" target="_top">[&gt;] Modo Marcos (Frames)</a></li>
+                    <li><a class="win95-btn" href="entrada.html">[&gt;] Puerta de Entrada</a></li>
+                </ul>
+
+                <hr class="green-hr">
+
+                <div class="winamp-box">
+                    <div class="winamp-titlebar">WINAMP v1.92 - MIDI</div>
+                    <div class="winamp-screen" id="winamp-status">[] Apretá PLAY, che</div>
+                    <div class="winamp-eq" id="winamp-eq">[__________]</div>
+                    <select id="winamp-track" class="winamp-select">
+                        <option value="soda">01. Soda Stereo (MIDI)</option>
+                        <option value="doom">02. Doom II E1M1 (MIDI)</option>
+                        <option value="charly">03. Charly García (MIDI)</option>
+                    </select>
+                    <div>
+                        <button type="button" class="winamp-btn" id="winamp-play">&gt; PLAY</button>
+                        <button type="button" class="winamp-btn" id="winamp-stop">[] STOP</button>
+                    </div>
+                    <div style="margin-top: 5px; font-size: 10px; color: #C0C0C0;">
+                        Bajar MIDI: <a id="winamp-download" href="audio/soda_ligera.mid">soda_ligera.mid</a>
+                    </div>
+                </div>
+
+                <div class="win95-box">
+                    <div class="win95-box-title">ACCESO TELEFÓNICO 0610</div>
+                    <div class="modem-screen">
+                        <div id="modem-status">[*] EN LINEA (0610)</div>
+                        <div id="modem-speed" style="color:#00FF00;">49.333 bps (56k)</div>
+                    </div>
+                    <button type="button" class="winamp-btn" id="modem-connect-btn">Reconectar 0610</button>
+                </div>
+
+                <div class="win95-box">
+                    <div class="win95-box-title">RELOJ Y PAPEL TAPIZ</div>
+                    <div class="modem-screen" style="text-align:center;">
+                        <div id="clock-98" style="color:#FFFF00;">--/--/1998 --:--:--</div>
+                        <div id="tarifa-98" style="font-size:9px; margin-top:2px;">Cargando tarifa...</div>
+                    </div>
+                    <select id="wallpaper-select" class="winamp-select" style="margin-top:4px; margin-bottom:4px;">
+                        <option value="stars">Estrellas GeoCities</option>
+                        <option value="marble">Mármol Gris</option>
+                        <option value="grid">Grilla Azul '98</option>
+                        <option value="bricks">Ladrillos Clásicos</option>
+                    </select>
+                    <button type="button" class="winamp-btn" id="stars-toggle">Estrellitas: ON</button>
+                    <button type="button" class="winamp-btn" id="fav-btn" style="margin-top:3px;">[+] Favoritos</button>
+                </div>
+
+                <div class="win95-box">
+                    <div class="win95-box-title">MI ESTADO EN ICQ</div>
+                    <img src="images/icq_flower.gif" width="32" height="32" border="0" alt="Flor de ICQ">
+                    <img src="images/badge_icq.gif" width="88" height="31" border="0" alt="ICQ 98a #14829301">
+                    <div class="icq-online" id="icq-status-box">UIN: 14829301<br>[*] CONECTADO</div>
+                    <button type="button" class="winamp-btn" id="icq-uhoh-btn" style="margin-top:4px;">Probar "Uh-oh!"</button>
+                </div>
+
+                <div class="win95-box">
+                    <div class="win95-box-title">SISTEMA WINDOWS 95</div>
+                    <button type="button" class="winamp-btn bsod-trigger" style="background-color:#AA0000; color:#FFFFFF;">[!] NO TOCAR</button>
+                </div>
+            </td>
+
+            <td class="content-cell" valign="top">
+                <a name="lan-arena"></a>
+                <center>
+                    <img src="images/skull_fire.gif" width="32" height="32" align="absmiddle" alt="Calavera en llamas">
+                    <font size="5" color="#00FF00"><b>:: SALÓN DE LA FAMA — COMPETITIVO LAN ::</b></font>
+                    <img src="images/skull_fire.gif" width="32" height="32" align="absmiddle" alt="Calavera en llamas">
+                </center>
+                <p>
+                    Acá están los verdaderos pesos pesados con los que nos matábamos en red local (ciber o llevando la torre entera a la casa de un amigo con cable coaxial BNC):
+                </p>
+
+                <table border="1" cellpadding="8" cellspacing="2" width="100%" bgcolor="#000020">
+                    <tr bgcolor="#800000">
+                        <td width="46" align="center"><font color="#FFFFFF"><b>Ícono</b></font></td>
+                        <td><font color="#FFFFFF"><b>Clásico &amp; Batallas con Amigos</b></font></td>
+                        <td width="130"><font color="#FFFFFF"><b>Especialidad</b></font></td>
+                    </tr>
+                    <tr>
+                        <td align="center"><img src="images/game_q3a.gif" width="32" height="32" alt="Quake III Arena"></td>
+                        <td>
+                            <b>Quake III Arena</b> <img src="images/hot_blink.gif" width="36" height="15" align="absmiddle" alt="HOT"><br>
+                            <font size="2">Puro reflejo y adrenalina. Duelos 1v1 en <i>Q3DM17 (The Longest Yard)</i> metiendo tiros de Railgun en el aire, Rocket Jump y <i>"IMPRESSIVE!"</i>.</font>
+                        </td>
+                        <td><font size="2" color="#00FFFF">Railgun +<br>Q3DM17 / FFA</font></td>
+                    </tr>
+                    <tr>
+                        <td align="center"><img src="images/game_starcraft.gif" width="32" height="32" alt="StarCraft"></td>
+                        <td>
+                            <b>StarCraft (+ Brood War)</b> <img src="images/hot_blink.gif" width="36" height="15" align="absmiddle" alt="HOT"><br>
+                            <font size="2">Noches interminables en <i>Big Game Hunters</i>: Zergling rush al minuto 4, Siege Tanks defendiendo el puente y el terror de escuchar <i>"Nuclear launch detected!"</i>.</font>
+                        </td>
+                        <td><font size="2" color="#00FF00">Protoss / Zerg<br>Big Game Hunters</font></td>
+                    </tr>
+                    <tr>
+                        <td align="center"><img src="images/game_warcraft.gif" width="32" height="32" alt="Warcraft I, II y III"></td>
+                        <td>
+                            <b>Warcraft I, II &amp; III</b><br>
+                            <font size="2">Desde <i>Orcs &amp; Humans</i> y las batallas navales de <i>Tides of Darkness</i> (<i>"Zug-zug!"</i>) hasta los héroes y partidas personalizadas en <i>Reign of Chaos / Frozen Throne</i>.</font>
+                        </td>
+                        <td><font size="2" color="#FFFF00">Orcos vs Humanos<br>+ Warcraft III LAN</font></td>
+                    </tr>
+                    <tr>
+                        <td align="center"><img src="images/game_redalert.gif" width="32" height="32" alt="Command &amp; Conquer Red Alert"></td>
+                        <td>
+                            <b>Command &amp; Conquer: Red Alert</b><br>
+                            <font size="2"><i>Hell March</i> sonando al palo, tanques Mammoth aplastando todo, Tanya volando edificios y torres Tesla friendo invasores en red IPX.</font>
+                        </td>
+                        <td><font size="2" color="#FF66FF">Soviéticos /<br>Mammoth Tank</font></td>
+                    </tr>
+                    <tr>
+                        <td align="center"><img src="images/game_doom.gif" width="32" height="32" alt="Doom y Doom II"></td>
+                        <td>
+                            <b>Doom &amp; Doom II: Hell on Earth</b><br>
+                            <font size="2">El padre de los Deathmatch por módem directo. Super Escopeta de dos caños, BFG 9000 y las partidas en <i>MAP01 (Entryway)</i>.</font>
+                        </td>
+                        <td><font size="2" color="#00FF00">Super Shotgun /<br>IDDQD / IDKFA</font></td>
+                    </tr>
+                    <tr>
+                        <td align="center"><img src="images/game_wolf3d.gif" width="32" height="32" alt="Wolfenstein 3D"></td>
+                        <td>
+                            <b>Wolfenstein 3D</b><br>
+                            <font size="2">Donde empezó todo en DOS: pasillos azules, ametralladora Gatling, secretos apretando la barra espaciadora contra las paredes y Mecha-Hitler.</font>
+                        </td>
+                        <td><font size="2" color="#00FFFF">MS-DOS /<br>Secretos en pared</font></td>
+                    </tr>
+                </table>
+
+                <br>
+                <div class="retro-box">
+                    <font color="#00FF00"><b>:: DESAFÍO DE CLAN '98 ::</b></font><br>
+                    Si jugás Quake III Arena, StarCraft o Warcraft en red y querés armar un 2v2 o 1v1, mandame un mensaje al <b>ICQ (#14829301)</b> o pasate por <a href="chat.html"><code>#argentina</code> en el mIRC</a>. ¡No vale mirar el monitor de al lado! ;-)
+                </div>
+
+                <center style="margin: 14px 0;">
+                    <img src="images/fire_bar.gif" class="pixel-art" width="440" height="14" alt="Separador animado">
+                </center>
+
+                <h2>:: BUSCAMINAS WINDOWS 95 (9×9 - 10 MINAS) ::</h2>
+                <p><font size="2">Click izquierdo para destapar. Click derecho (o el botón de bandera) para marcar una mina.</font></p>
+
+                <center>
+                    <div class="mines-window">
+                        <div class="win95-box-title">Buscaminas</div>
+                        <table border="0" cellpadding="4" cellspacing="0" width="100%" bgcolor="#C0C0C0" style="border: 2px inset #808080; margin-bottom: 6px;">
+                            <tr>
+                                <td align="left" width="70">
+                                    <span id="mines-count" class="mines-led">010</span>
+                                </td>
+                                <td align="center">
+                                    <button type="button" id="mines-reset" class="winamp-btn" style="font-size:13px; padding:2px 8px;">:-)</button>
+                                </td>
+                                <td align="right" width="70">
+                                    <span id="mines-timer" class="mines-led">000</span>
+                                </td>
+                            </tr>
+                        </table>
+
+                        <table id="mines-board" class="mines-board" border="0" cellpadding="0" cellspacing="0"></table>
+
+                        <div style="margin-top: 8px;">
+                            <button type="button" id="mines-flag-mode" class="winamp-btn">Modo Bandera: OFF</button>
+                            <span id="mines-status" style="color:#000080; font-size:11px; font-weight:bold; margin-left:6px;">¡A jugar!</span>
+                        </div>
+                    </div>
+                </center>
+
+                <center style="margin: 16px 0;">
+                    <img src="images/rainbow_line.gif" class="pixel-art" width="440" alt="Separador">
+                </center>
+
+                <h2>:: TRIVIA ARGENTINA DE INTERNET '98 ::</h2>
+                <p><font size="2">¿Cuánto te acordás de la web a 56k en Buenos Aires? Respondé las 6 preguntas y ganate tu diploma ASCII:</font></p>
+
+                <form id="trivia-form" class="retro-box">
+                    <div id="trivia-questions">
+                        <p>
+                            <b>1. ¿Qué prefijo telefónico se marcaba en Argentina para pagar tarifa reducida al conectarse a Internet?</b><br>
+                            <label><input type="radio" name="q1" value="a"> 0800</label><br>
+                            <label><input type="radio" name="q1" value="b"> 0610</label><br>
+                            <label><input type="radio" name="q1" value="c"> 0900</label>
+                        </p>
+                        <p>
+                            <b>2. ¿Qué programa de chat hacía el famoso sonido "Uh-oh!" cada vez que te llegaba un mensaje?</b><br>
+                            <label><input type="radio" name="q2" value="a"> ICQ</label><br>
+                            <label><input type="radio" name="q2" value="b"> mIRC</label><br>
+                            <label><input type="radio" name="q2" value="c"> Netscape Messenger</label>
+                        </p>
+                        <p>
+                            <b>3. En el Doom II, ¿qué código tenías que escribir para volverte invencible (Modo Dios)?</b><br>
+                            <label><input type="radio" name="q3" value="a"> PEPPERONI PIZZA</label><br>
+                            <label><input type="radio" name="q3" value="b"> DNKROZ</label><br>
+                            <label><input type="radio" name="q3" value="c"> IDDQD</label>
+                        </p>
+                        <p>
+                            <b>4. ¿Qué famosa frase decía la oveja/llama en el archivo de prueba de Winamp?</b><br>
+                            <label><input type="radio" name="q4" value="a"> "It really whips the llama's ass!"</label><br>
+                            <label><input type="radio" name="q4" value="b"> "You've got mail!"</label><br>
+                            <label><input type="radio" name="q4" value="c"> "Hail to the king, baby!"</label>
+                        </p>
+                        <p>
+                            <b>5. ¿Cuál era la placa aceleradora 3D más deseada de 1998 para jugar al Quake II/III con OpenGL?</b><br>
+                            <label><input type="radio" name="q5" value="a"> SoundBlaster 16</label><br>
+                            <label><input type="radio" name="q5" value="b"> 3dfx Voodoo2</label><br>
+                            <label><input type="radio" name="q5" value="c"> US Robotics Sportster</label>
+                        </p>
+                        <p>
+                            <b>6. ¿Qué pasaba en tu casa si alguien levantaba el tubo del teléfono mientras estabas conectado?</b><br>
+                            <label><input type="radio" name="q6" value="a"> Se duplicaba la velocidad de bajada</label><br>
+                            <label><input type="radio" name="q6" value="b"> Se cortaba Internet al instante (y perdías el MP3 al 94%)</label><br>
+                            <label><input type="radio" name="q6" value="c"> Cambiaba la canción del Winamp</label>
+                        </p>
+                    </div>
+                    <center>
+                        <input type="submit" class="win95-btn" style="display:inline-block; width:auto; padding:6px 18px;" value="¡Corregir Trivia '98!">
+                    </center>
+                </form>
+
+                <div id="trivia-result"></div>
+
+                <p align="center" style="margin-top: 16px;">
+                    <a class="win95-btn" style="display:inline-block; padding:6px 18px;" href="index.html">&lt;&lt; Volver al Inicio</a>
+                </p>
+            </td>
+        </tr>
+    </table>
+</center>
+
+<script src="retro.js"></script>
+</body>
+</html>

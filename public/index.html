@@ -1,7 +1,7 @@
-<!DOCTYPE html>
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GuilleDiPa '98 - Mi Página Personal en la Web</title>
     <link rel="stylesheet" type="text/css" href="style.css">
@@ -9,7 +9,11 @@
 <body bgcolor="#000000" text="#FFFF00" link="#00FFFF" vlink="#FF66FF">
 
 <center>
-    <h1 class="retro-title blink">¡BIENVENIDOS A MI SITIO PERSONAL!</h1>
+    <h1 class="retro-title blink">
+        <img src="images/earth_spin.gif" width="32" height="32" align="absmiddle" alt="Planeta Tierra girando">
+        ¡BIENVENIDOS A MI SITIO PERSONAL!
+        <img src="images/earth_spin.gif" width="32" height="32" align="absmiddle" alt="Planeta Tierra girando">
+    </h1>
 
     <table class="main-frame" border="1" bgcolor="#000000" bordercolor="#808080">
         <tr>
@@ -29,9 +33,16 @@
                 <ul class="win95-nav">
                     <li><a class="win95-btn active" href="index.html">[*] Inicio</a></li>
                     <li><a class="win95-btn" href="intereses.html">[+] Mis Intereses</a></li>
+                    <li><a class="win95-btn" href="software.html">[+] Software '98</a></li>
+                    <li><a class="win95-btn" href="descargas.html">[+] Descargas y Trucos</a></li>
+                    <li><a class="win95-btn" href="bitacora.html">[+] Bitácora '98</a></li>
+                    <li><a class="win95-btn" href="chat.html">[+] Chat mIRC #argentina</a></li>
+                    <li><a class="win95-btn" href="juegos.html">[+] Juegos &amp; LAN '98</a></li>
                     <li><a class="win95-btn" href="gifs.html">[+] Museo de GIFs</a></li>
                     <li><a class="win95-btn" href="links.html">[+] Links '98</a></li>
                     <li><a class="win95-btn" href="#guestbook">[+] Libro de Visitas</a></li>
+                    <li><a class="win95-btn" href="frames.html">[&gt;] Modo Marcos (Frames)</a></li>
+                    <li><a class="win95-btn" href="entrada.html">[&gt;] Puerta de Entrada</a></li>
                 </ul>
 
                 <hr class="green-hr">
@@ -40,6 +51,7 @@
                 <div class="winamp-box">
                     <div class="winamp-titlebar">WINAMP v1.92 - MIDI</div>
                     <div class="winamp-screen" id="winamp-status">[] Apretá PLAY, che</div>
+                    <div class="winamp-eq" id="winamp-eq">[__________]</div>
                     <select id="winamp-track" class="winamp-select">
                         <option value="soda">01. Soda Stereo (MIDI)</option>
                         <option value="doom">02. Doom II E1M1 (MIDI)</option>
@@ -50,26 +62,62 @@
                         <button type="button" class="winamp-btn" id="winamp-stop">[] STOP</button>
                     </div>
                     <div style="margin-top: 5px; font-size: 10px; color: #C0C0C0;">
-                        Bajar archivo: <a href="audio/music.mid">music.mid</a>
+                        Bajar MIDI: <a id="winamp-download" href="audio/soda_ligera.mid">soda_ligera.mid</a>
                     </div>
                 </div>
 
+                <!-- Simulador Módem 56k / 0610 -->
+                <div class="win95-box">
+                    <div class="win95-box-title">ACCESO TELEFÓNICO 0610</div>
+                    <div class="modem-screen">
+                        <div id="modem-status">[*] EN LINEA (0610)</div>
+                        <div id="modem-speed" style="color:#00FF00;">49.333 bps (56k)</div>
+                    </div>
+                    <button type="button" class="winamp-btn" id="modem-connect-btn">Reconectar 0610</button>
+                </div>
+
+                <!-- Reloj Tarifa Reducida + Papel Tapiz + Estrellitas -->
+                <div class="win95-box">
+                    <div class="win95-box-title">RELOJ Y PAPEL TAPIZ</div>
+                    <div class="modem-screen" style="text-align:center;">
+                        <div id="clock-98" style="color:#FFFF00;">--/--/1998 --:--:--</div>
+                        <div id="tarifa-98" style="font-size:9px; margin-top:2px;">Cargando tarifa...</div>
+                    </div>
+                    <select id="wallpaper-select" class="winamp-select" style="margin-top:4px; margin-bottom:4px;">
+                        <option value="stars">Estrellas GeoCities</option>
+                        <option value="marble">Mármol Gris</option>
+                        <option value="grid">Grilla Azul '98</option>
+                        <option value="bricks">Ladrillos Clásicos</option>
+                    </select>
+                    <button type="button" class="winamp-btn" id="stars-toggle">Estrellitas: ON</button>
+                    <button type="button" class="winamp-btn" id="fav-btn" style="margin-top:3px;">[+] Favoritos</button>
+                </div>
+
                 <!-- Tarjeta ICQ / mIRC -->
-                <div class="icq-box">
-                    <b>MI ESTADO EN ICQ</b>
-                    <div class="icq-online">UIN: 14829301<br>[*] CONECTADO</div>
+                <div class="win95-box">
+                    <div class="win95-box-title">MI ESTADO EN ICQ</div>
+                    <img src="images/icq_flower.gif" width="32" height="32" border="0" alt="Flor de ICQ">
+                    <img src="images/badge_icq.gif" width="88" height="31" border="0" alt="ICQ 98a #14829301">
+                    <div class="icq-online" id="icq-status-box">UIN: 14829301<br>[*] CONECTADO</div>
+                    <button type="button" class="winamp-btn" id="icq-uhoh-btn" style="margin-top:4px;">Probar "Uh-oh!"</button>
                     <div style="margin-top:4px; font-size:10px;">
-                        mIRC: #argentina<br>
-                        (irc.ciudad.com.ar)
+                        mIRC: <a href="chat.html" style="color:#000080;">#argentina</a>
                     </div>
                 </div>
 
                 <!-- Premio trucho de los 90 -->
                 <div class="award-box">
+                    <img src="images/ufo_spin.gif" width="36" height="24" border="0" alt="OVNI clásico"><br>
                     <b>* PREMIO WEB '98 *</b><br>
                     Página Más Copada<br>
                     de Buenos Aires<br>
                     <font size="1" color="#FFFF00">(Noviembre 1998)</font>
+                </div>
+
+                <!-- Easter Egg Pantalla Azul Windows 95 -->
+                <div class="win95-box">
+                    <div class="win95-box-title">SISTEMA WINDOWS 95</div>
+                    <button type="button" class="winamp-btn bsod-trigger" style="background-color:#AA0000; color:#FFFFFF;">[!] NO TOCAR</button>
                 </div>
 
                 <img src="images/torch.gif" class="pixel-art" width="60" alt="Obra en curso">
@@ -85,14 +133,72 @@
                     ¡Hola che! Esta es mi página personal en la Web. La armé toda a mano en el <i>Bloc de Notas de Windows 95</i> mientras esperaba que bajen los MP3s por la línea de teléfono. ¡Ojalá te cope!
                 </p>
                 <p>
-                    <font color="#00FFFF"><b>Dato técnico:</b></font> Este sitio está pensado para una resolución de <b>800×600</b> (256 colores) y se ve de diez en <i>Netscape Communicator 4.0</i> o <i>Internet Explorer 4</i>.
+                    <font color="#00FFFF"><b>Dato técnico:</b></font> Este sitio está pensado para una resolución de <b>800×600</b> (256 colores) y se ve de diez en <i>Netscape Communicator 4.0</i> o <i>Internet Explorer 4</i>. <font size="2" color="#C0C0C0">(Si querés escuchar el Winamp sin que se corte al navegar, probá el <a href="frames.html" target="_top">Modo Marcos / Frameset</a>).</font>
                 </p>
 
+                <!-- Escritorio Interactivo 1998 (Image Map <map>) -->
+                <center>
+                    <font color="#00FF00"><b>:: MI ESCRITORIO DEL '98 (HACÉ CLICK EN CADA OBJETO) ::</b></font>
+                </center>
+                <div class="desk-wrap">
+                    <img src="images/desk_98.gif" width="460" height="250" usemap="#escritorio98" border="2" alt="Escritorio interactivo de 1998: hacé click en el monitor, módem, disquetes, parlantes o diario">
+                    <map name="escritorio98">
+                        <area shape="rect" coords="22,24,166,182" href="intereses.html" alt="Mi Compu Pentium II" title="Monitor CRT -> Mis Intereses y Compu '98">
+                        <area shape="rect" coords="184,60,284,158" href="chat.html" alt="Chat mIRC #argentina" title="Módem USR 56k -> Chat mIRC #argentina">
+                        <area shape="rect" coords="180,160,278,234" href="descargas.html" alt="Descargas y Trucos" title="Caja de Disquetes -> Descargas y Trucos">
+                        <area shape="rect" coords="304,40,442,152" href="juegos.html" alt="Juegos '98" title="Parlantes y Gamepad -> Buscaminas y Trivia '98">
+                        <area shape="rect" coords="296,162,440,236" href="bitacora.html" alt="Bitácora del Webmaster" title="Cuaderno -> Bitácora del Webmaster '98">
+                    </map>
+                </div>
+
                 <div class="retro-box">
-                    <font color="#00FF00"><b>:: NOVEDADES (WHAT'S NEW!) ::</b></font><br>
-                    <span class="new-badge">NUEVO!</span> ¡Sumamos 3 temazos MIDI en el Winamp (Soda, Doom II y Charly)!<br>
-                    <span class="new-badge">NUEVO!</span> Fijate el <a href="gifs.html">Museo de GIFs</a> con fondo mármol y los <a href="links.html">Links de 1998</a>.<br>
-                    <span class="new-badge">NUEVO!</span> ¡Votá en la encuesta de módems y dejá tu firma abajo!
+                    <font color="#00FF00"><b>:: NOVEDADES (WHAT'S NEW!) ::</b></font><br><br>
+                    <img src="images/hot_blink.gif" width="36" height="15" border="0" align="absmiddle" alt="HOT"> ¡Nueva sección <a href="juegos.html#lan-arena">Arena LAN Competitiva</a>: Quake III Arena, StarCraft, Warcraft, Red Alert, Doom y Wolfenstein!<br>
+                    <img src="images/new_blink.gif" width="38" height="15" border="0" align="absmiddle" alt="NUEVO"> ¡Estrenamos el <a href="software.html">Kit de Software '98 estilo TUCOWS</a> (con ICQ, Winamp, mIRC, WinZip y vaquitas)!<br>
+                    <img src="images/new_blink.gif" width="38" height="15" border="0" align="absmiddle" alt="NUEVO"> ¡Chateá en el <a href="chat.html">Canal mIRC #argentina</a> (probá <code>/slap</code> y <code>/nick</code>)!<br>
+                    <img src="images/arrows_anim.gif" width="28" height="14" border="0" align="absmiddle" alt="Flechas"> ¡Probá el <a href="frames.html" target="_top">Modo Marcos (Frameset)</a> para que la música no se corte nunca!
+                </div>
+
+                <!-- Tira de Clásicos LAN con Amigos -->
+                <table border="1" bordercolor="#00FF00" bgcolor="#08081A" cellpadding="6" width="100%">
+                    <tr>
+                        <td align="center">
+                            <img src="images/skull_fire.gif" width="24" height="24" align="absmiddle" alt="Calavera">
+                            <font color="#00FF00"><b>:: MIS CLÁSICOS DE COMPETENCIA LAN CON AMIGOS ::</b></font>
+                            <img src="images/skull_fire.gif" width="24" height="24" align="absmiddle" alt="Calavera"><br><br>
+                            <a href="juegos.html#lan-arena" title="Quake III Arena"><img src="images/game_q3a.gif" width="32" height="32" border="1" alt="Quake III Arena"></a>
+                            <a href="juegos.html#lan-arena" title="StarCraft"><img src="images/game_starcraft.gif" width="32" height="32" border="1" alt="StarCraft"></a>
+                            <a href="juegos.html#lan-arena" title="Warcraft I, II y III"><img src="images/game_warcraft.gif" width="32" height="32" border="1" alt="Warcraft I, II y III"></a>
+                            <a href="juegos.html#lan-arena" title="C&amp;C Red Alert"><img src="images/game_redalert.gif" width="32" height="32" border="1" alt="C&amp;C Red Alert"></a>
+                            <a href="juegos.html#lan-arena" title="Doom II"><img src="images/game_doom.gif" width="32" height="32" border="1" alt="Doom II"></a>
+                            <a href="juegos.html#lan-arena" title="Wolfenstein 3D"><img src="images/game_wolf3d.gif" width="32" height="32" border="1" alt="Wolfenstein 3D"></a><br>
+                            <font size="2"><a href="juegos.html#lan-arena">&gt;&gt; Entrá al Salón de la Fama LAN (Q3A, StarCraft, Warcraft, Red Alert...)</a></font>
+                        </td>
+                    </tr>
+                </table>
+                <br>
+
+                <!-- Buscador estilo AltaVista '98 -->
+                <div class="altavista-box">
+                    <form id="altavista-form">
+                        <table border="0" cellpadding="4" cellspacing="0" width="100%">
+                            <tr>
+                                <td colspan="2">
+                                    <font color="#000080" size="4"><b>ALTAVISTA</b></font>
+                                    <font color="#CC0000" size="2"><b> '98 BUSCADOR INTERNO</b></font>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <input type="text" id="altavista-query" placeholder="Buscá en el sitio (ej: doom, midi, mirc, voodoo2, 0610)..." style="width:98%; font-family:Arial,sans-serif; font-size:13px; border:2px inset #808080; padding:3px;">
+                                </td>
+                                <td width="85" align="right">
+                                    <input type="submit" class="winamp-btn" value="Buscar!">
+                                </td>
+                            </tr>
+                        </table>
+                    </form>
+                    <div id="altavista-results" style="margin-top:6px;"></div>
                 </div>
 
                 <center>
@@ -101,11 +207,14 @@
                 </center>
 
                 <center style="margin: 14px 0;">
-                    <img src="images/rainbow_line.gif" class="pixel-art" width="440" alt="Separador de construcción">
+                    <img src="images/fire_bar.gif" class="pixel-art" width="440" height="14" alt="Separador animado de fuego">
                 </center>
 
                 <a name="intereses"></a>
-                <h2>MIS INTERESES</h2>
+                <h2>
+                    <img src="images/pc_98.gif" width="32" height="32" align="absmiddle" alt="PC '98">
+                    MIS INTERESES
+                </h2>
                 <ul>
                     <li>Armar páginas en <b>HTML 4.0</b> puro (tablas con borde gris y nada de pavadas raras)</li>
                     <li>Navegar por la <b>Superautopista de la Información</b> con tarifa reducida después de las 22hs</li>
@@ -142,7 +251,7 @@
                 </table>
 
                 <center style="margin: 14px 0;">
-                    <img src="images/rainbow_line.gif" class="pixel-art" width="440" alt="Separador de construcción">
+                    <img src="images/fire_bar.gif" class="pixel-art" width="440" height="14" alt="Separador animado">
                 </center>
 
                 <a name="guestbook"></a>
@@ -167,6 +276,7 @@
                                     <option value="8-)">8-) Re groso</option>
                                     <option value=":-D">:-D Cague de risa</option>
                                     <option value=";-P">;-P Guiño noventoso</option>
+                                    <option value="\m/(-.-)\m/">\m/(-.-)\m/ Aguante el rock</option>
                                 </select>
                             </td>
                         </tr>
@@ -188,12 +298,28 @@
                     <img src="images/welcome.gif" class="pixel-art" width="460" alt="Banner de sitio en construcción">
                 </center>
 
+                <!-- Enlazame en tu web (Banner 88x31) -->
+                <div class="retro-box">
+                    <table border="0" cellpadding="6" width="100%">
+                        <tr>
+                            <td width="100" align="center" valign="middle">
+                                <img src="images/badge_guilledipa.gif" width="88" height="31" border="0" alt="GuilleDiPa Sitio '98">
+                            </td>
+                            <td valign="top">
+                                <font color="#00FF00"><b>:: ¡ENLAZAME EN TU PÁGINA DE GEOCITIES! ::</b></font><br>
+                                <font size="2">Copiá y pegá este HTML en tu web (haceme click y apretá Ctrl+C):</font><br>
+                                <textarea id="banner-code" class="code-snippet" rows="2" readonly>&lt;a href="https://guilledipa.neocities.org/"&gt;&lt;img src="https://guilledipa.neocities.org/images/badge_guilledipa.gif" width="88" height="31" border="0" alt="GuilleDiPa '98"&gt;&lt;/a&gt;</textarea>
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+
                 <center>
                     <font color="#FFFF00"><b>:: Webring de Sitios Amigos ::</b></font><br><br>
                     <table border="1" cellpadding="6" bgcolor="#000020">
                         <tr>
-                            <td><a id="webring-prev" href="gifs.html">&lt;&lt; Anterior</a></td>
-                            <td>[ <a id="webring-random" href="links.html">Sitio Aleatorio</a> ]</td>
+                            <td><a id="webring-prev" href="links.html">&lt;&lt; Anterior</a></td>
+                            <td>[ <a id="webring-random" href="juegos.html">Sitio Aleatorio</a> ]</td>
                             <td><a id="webring-next" href="intereses.html">Siguiente &gt;&gt;</a></td>
                         </tr>
                     </table>
@@ -208,9 +334,15 @@
     <font size="2">
         [ <a href="index.html">Inicio</a> |
         <a href="intereses.html">Mis Intereses</a> |
+        <a href="software.html">Software '98</a> |
+        <a href="descargas.html">Descargas</a> |
+        <a href="bitacora.html">Bitácora '98</a> |
+        <a href="chat.html">Chat mIRC</a> |
+        <a href="juegos.html">Juegos &amp; LAN</a> |
         <a href="gifs.html">Museo de GIFs</a> |
         <a href="links.html">Links '98</a> |
-        <a href="#guestbook">Libro de Visitas</a> ]
+        <a href="#guestbook">Libro de Visitas</a> |
+        <a href="frames.html" target="_top">Modo Frames</a> ]
     </font>
 
     <br><br>
@@ -226,26 +358,34 @@
 
     <br>
     <img src="images/email.gif" class="pixel-art" width="260" alt="Sección de correo en construcción"><br>
-    <a href="mailto:admin@neocities.org">[!] ¡Mandame un mail!</a>
+    <a href="mailto:admin@neocities.org">
+        <img src="images/mail_spin.gif" width="32" height="24" border="0" align="absmiddle" alt="Sobre animado">
+        [!] ¡Mandame un mail!
+    </a>
     <br><br>
 
-    <!-- Botones clásicos 88x31 -->
+    <!-- Botones clásicos 88x31 reales en GIF -->
     <table border="0" cellpadding="4">
         <tr>
-            <td><img src="images/netscape.gif" width="88" height="31" alt="Netscape Now!"></td>
-            <td><img src="images/800x600.gif" width="88" height="31" alt="GeoCities Style"></td>
-            <td><img src="images/notepad.gif" width="88" height="31" alt="Free Microsoft Internet Explorer"></td>
-            <td><span class="badge-88x31 badge-notepad">HECHO CON<br>BLOC DE NOTAS</span></td>
-            <td><span class="badge-88x31 badge-800x600">MEJOR EN<br>800 x 600</span></td>
-            <td><span class="badge-88x31 badge-html4">HTML 4.0<br>PURO</span></td>
-            <td><span class="badge-88x31 badge-norton">LIBRE VIRUS<br>NORTON 4.0</span></td>
+            <td><img src="images/netscape.gif" width="88" height="31" border="0" alt="Netscape Now!"></td>
+            <td><img src="images/800x600.gif" width="88" height="31" border="0" alt="GeoCities Style"></td>
+            <td><img src="images/notepad.gif" width="88" height="31" border="0" alt="Free Microsoft Internet Explorer"></td>
+            <td><img src="images/badge_notepad.gif" width="88" height="31" border="0" alt="Hecho con Bloc de Notas"></td>
+            <td><img src="images/badge_800x600.gif" width="88" height="31" border="0" alt="Mejor en 800x600"></td>
+        </tr>
+        <tr>
+            <td><img src="images/badge_html4.gif" width="88" height="31" border="0" alt="HTML 4.0 Puro"></td>
+            <td><img src="images/badge_norton.gif" width="88" height="31" border="0" alt="Sin Virus Norton 4.0"></td>
+            <td><a href="software.html"><img src="images/badge_tucows.gif" width="88" height="31" border="0" alt="5 Vaquitas TUCOWS"></a></td>
+            <td><a href="software.html"><img src="images/badge_shockwave.gif" width="88" height="31" border="0" alt="Get Shockwave"></a></td>
+            <td><a href="frames.html" target="_top"><img src="images/badge_frames.gif" width="88" height="31" border="0" alt="Entrar en Modo Frames"></a></td>
         </tr>
     </table>
 
     <br>
     <font size="1" color="#C0C0C0">
         Copyright (c) 1998 GuilleDiPa - Buenos Aires, Argentina. Todos los derechos reservados.<br>
-        Última actualización: 14 de Noviembre de 1998 | Optimizado para módem 56k.
+        Última actualización: 14 de Noviembre de 1998 | Optimizado para Netscape Communicator 4.0 y módem 56k.
     </font>
 </center>
 

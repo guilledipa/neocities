@@ -1,7 +1,7 @@
-<!DOCTYPE html>
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Links '98 - GuilleDiPa '98</title>
     <link rel="stylesheet" type="text/css" href="style.css">
@@ -25,10 +25,74 @@
                 <ul class="win95-nav">
                     <li><a class="win95-btn" href="index.html">[*] Inicio</a></li>
                     <li><a class="win95-btn" href="intereses.html">[+] Mis Intereses</a></li>
+                    <li><a class="win95-btn" href="software.html">[+] Software '98</a></li>
+                    <li><a class="win95-btn" href="descargas.html">[+] Descargas y Trucos</a></li>
+                    <li><a class="win95-btn" href="bitacora.html">[+] Bitácora '98</a></li>
+                    <li><a class="win95-btn" href="chat.html">[+] Chat mIRC #argentina</a></li>
+                    <li><a class="win95-btn" href="juegos.html">[+] Juegos &amp; LAN '98</a></li>
                     <li><a class="win95-btn" href="gifs.html">[+] Museo de GIFs</a></li>
                     <li><a class="win95-btn active" href="links.html">[+] Links '98</a></li>
                     <li><a class="win95-btn" href="index.html#guestbook">[+] Libro de Visitas</a></li>
+                    <li><a class="win95-btn" href="frames.html" target="_top">[&gt;] Modo Marcos (Frames)</a></li>
+                    <li><a class="win95-btn" href="entrada.html">[&gt;] Puerta de Entrada</a></li>
                 </ul>
+                <hr class="green-hr">
+
+                <div class="winamp-box">
+                    <div class="winamp-titlebar">WINAMP v1.92 - MIDI</div>
+                    <div class="winamp-screen" id="winamp-status">[] Apretá PLAY, che</div>
+                    <div class="winamp-eq" id="winamp-eq">[__________]</div>
+                    <select id="winamp-track" class="winamp-select">
+                        <option value="soda">01. Soda Stereo (MIDI)</option>
+                        <option value="doom">02. Doom II E1M1 (MIDI)</option>
+                        <option value="charly">03. Charly García (MIDI)</option>
+                    </select>
+                    <div>
+                        <button type="button" class="winamp-btn" id="winamp-play">&gt; PLAY</button>
+                        <button type="button" class="winamp-btn" id="winamp-stop">[] STOP</button>
+                    </div>
+                    <div style="margin-top: 5px; font-size: 10px; color: #C0C0C0;">
+                        Bajar MIDI: <a id="winamp-download" href="audio/soda_ligera.mid">soda_ligera.mid</a>
+                    </div>
+                </div>
+
+                <div class="win95-box">
+                    <div class="win95-box-title">ACCESO TELEFÓNICO 0610</div>
+                    <div class="modem-screen">
+                        <div id="modem-status">[*] EN LINEA (0610)</div>
+                        <div id="modem-speed" style="color:#00FF00;">49.333 bps (56k)</div>
+                    </div>
+                    <button type="button" class="winamp-btn" id="modem-connect-btn">Reconectar 0610</button>
+                </div>
+
+                <div class="win95-box">
+                    <div class="win95-box-title">RELOJ Y PAPEL TAPIZ</div>
+                    <div class="modem-screen" style="text-align:center;">
+                        <div id="clock-98" style="color:#FFFF00;">--/--/1998 --:--:--</div>
+                        <div id="tarifa-98" style="font-size:9px; margin-top:2px;">Cargando tarifa...</div>
+                    </div>
+                    <select id="wallpaper-select" class="winamp-select" style="margin-top:4px; margin-bottom:4px;">
+                        <option value="stars">Estrellas GeoCities</option>
+                        <option value="marble">Mármol Gris</option>
+                        <option value="grid">Grilla Azul '98</option>
+                        <option value="bricks">Ladrillos Clásicos</option>
+                    </select>
+                    <button type="button" class="winamp-btn" id="stars-toggle">Estrellitas: ON</button>
+                    <button type="button" class="winamp-btn" id="fav-btn" style="margin-top:3px;">[+] Favoritos</button>
+                </div>
+
+                <div class="win95-box">
+                    <div class="win95-box-title">MI ESTADO EN ICQ</div>
+                    <img src="images/icq_flower.gif" width="32" height="32" border="0" alt="Flor de ICQ">
+                    <img src="images/badge_icq.gif" width="88" height="31" border="0" alt="ICQ 98a #14829301">
+                    <div class="icq-online" id="icq-status-box">UIN: 14829301<br>[*] CONECTADO</div>
+                    <button type="button" class="winamp-btn" id="icq-uhoh-btn" style="margin-top:4px;">Probar "Uh-oh!"</button>
+                </div>
+
+                <div class="win95-box">
+                    <div class="win95-box-title">SISTEMA WINDOWS 95</div>
+                    <button type="button" class="winamp-btn bsod-trigger" style="background-color:#AA0000; color:#FFFFFF;">[!] NO TOCAR</button>
+                </div>
             </td>
 
             <td class="content-cell" valign="top">
@@ -71,7 +135,17 @@
 
                 <div class="retro-box">
                     <font color="#00FF00"><b>[*] ¿Querés intercambiar banners 88×31 o sumarte al Webring?</b></font><br>
-                    Firmá el <a href="index.html#guestbook">Libro de Visitas</a> o mandame un mensaje por ICQ (#14829301) con la dirección de tu sitio. ¡Todo suma!
+                    Firmá el <a href="index.html#guestbook">Libro de Visitas</a> o mandame un mensaje por ICQ (#14829301) con la dirección de tu sitio.<br><br>
+                    <table border="0" cellpadding="4" width="100%">
+                        <tr>
+                            <td width="100" align="center">
+                                <img src="images/badge_guilledipa.gif" width="88" height="31" border="0" alt="GuilleDiPa '98">
+                            </td>
+                            <td>
+                                <textarea id="banner-code" class="code-snippet" rows="2" readonly>&lt;a href="https://guilledipa.neocities.org/"&gt;&lt;img src="https://guilledipa.neocities.org/images/badge_guilledipa.gif" width="88" height="31" border="0" alt="GuilleDiPa '98"&gt;&lt;/a&gt;</textarea>
+                            </td>
+                        </tr>
+                    </table>
                 </div>
 
                 <p align="center" style="margin-top: 16px;">
@@ -82,5 +156,6 @@
     </table>
 </center>
 
+<script src="retro.js"></script>
 </body>
 </html>

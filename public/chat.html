@@ -1,0 +1,173 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html lang="es">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mIRC 5.4 #argentina - GuilleDiPa '98</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body bgcolor="#000000" text="#FFFF00" link="#00FFFF" vlink="#FF66FF">
+
+<center>
+    <h1 class="retro-title">MIRC 5.4 — CANAL #ARGENTINA</h1>
+
+    <table class="main-frame" border="1" bgcolor="#000000" bordercolor="#808080">
+        <tr>
+            <td colspan="2">
+                <marquee scrollamount="5">
+                    *** Conectado a irc.ciudad.com.ar:6667 *** Canal #argentina *** Topic: "¡Aguante el 0610, Soda Stereo y los MP3 por DCC! Prohibido hacer flood" ***
+                </marquee>
+            </td>
+        </tr>
+        <tr>
+            <td class="sidebar-cell" valign="top" align="center">
+                <img src="images/torch.gif" class="pixel-art" width="70" alt="Obra en curso"><br>
+                <font size="4" color="#00FF00"><b>:: MENÚ ::</b></font>
+                <hr class="green-hr">
+
+                <ul class="win95-nav">
+                    <li><a class="win95-btn" href="index.html">[*] Inicio</a></li>
+                    <li><a class="win95-btn" href="intereses.html">[+] Mis Intereses</a></li>
+                    <li><a class="win95-btn" href="software.html">[+] Software '98</a></li>
+                    <li><a class="win95-btn" href="descargas.html">[+] Descargas y Trucos</a></li>
+                    <li><a class="win95-btn" href="bitacora.html">[+] Bitácora '98</a></li>
+                    <li><a class="win95-btn active" href="chat.html">[+] Chat mIRC #argentina</a></li>
+                    <li><a class="win95-btn" href="juegos.html">[+] Juegos &amp; LAN '98</a></li>
+                    <li><a class="win95-btn" href="gifs.html">[+] Museo de GIFs</a></li>
+                    <li><a class="win95-btn" href="links.html">[+] Links '98</a></li>
+                    <li><a class="win95-btn" href="index.html#guestbook">[+] Libro de Visitas</a></li>
+                    <li><a class="win95-btn" href="frames.html" target="_top">[&gt;] Modo Marcos (Frames)</a></li>
+                    <li><a class="win95-btn" href="entrada.html">[&gt;] Puerta de Entrada</a></li>
+                </ul>
+
+                <hr class="green-hr">
+
+                <div class="winamp-box">
+                    <div class="winamp-titlebar">WINAMP v1.92 - MIDI</div>
+                    <div class="winamp-screen" id="winamp-status">[] Apretá PLAY, che</div>
+                    <div class="winamp-eq" id="winamp-eq">[__________]</div>
+                    <select id="winamp-track" class="winamp-select">
+                        <option value="soda">01. Soda Stereo (MIDI)</option>
+                        <option value="doom">02. Doom II E1M1 (MIDI)</option>
+                        <option value="charly">03. Charly García (MIDI)</option>
+                    </select>
+                    <div>
+                        <button type="button" class="winamp-btn" id="winamp-play">&gt; PLAY</button>
+                        <button type="button" class="winamp-btn" id="winamp-stop">[] STOP</button>
+                    </div>
+                    <div style="margin-top: 5px; font-size: 10px; color: #C0C0C0;">
+                        Bajar MIDI: <a id="winamp-download" href="audio/soda_ligera.mid">soda_ligera.mid</a>
+                    </div>
+                </div>
+
+                <div class="win95-box">
+                    <div class="win95-box-title">ACCESO TELEFÓNICO 0610</div>
+                    <div class="modem-screen">
+                        <div id="modem-status">[*] EN LINEA (0610)</div>
+                        <div id="modem-speed" style="color:#00FF00;">49.333 bps (56k)</div>
+                    </div>
+                    <button type="button" class="winamp-btn" id="modem-connect-btn">Reconectar 0610</button>
+                </div>
+
+                <div class="win95-box">
+                    <div class="win95-box-title">RELOJ Y PAPEL TAPIZ</div>
+                    <div class="modem-screen" style="text-align:center;">
+                        <div id="clock-98" style="color:#FFFF00;">--/--/1998 --:--:--</div>
+                        <div id="tarifa-98" style="font-size:9px; margin-top:2px;">Cargando tarifa...</div>
+                    </div>
+                    <select id="wallpaper-select" class="winamp-select" style="margin-top:4px; margin-bottom:4px;">
+                        <option value="stars">Estrellas GeoCities</option>
+                        <option value="marble">Mármol Gris</option>
+                        <option value="grid">Grilla Azul '98</option>
+                        <option value="bricks">Ladrillos Clásicos</option>
+                    </select>
+                    <button type="button" class="winamp-btn" id="stars-toggle">Estrellitas: ON</button>
+                    <button type="button" class="winamp-btn" id="fav-btn" style="margin-top:3px;">[+] Favoritos</button>
+                </div>
+
+                <div class="win95-box">
+                    <div class="win95-box-title">MI ESTADO EN ICQ</div>
+                    <img src="images/icq_flower.gif" width="32" height="32" border="0" alt="Flor de ICQ">
+                    <img src="images/badge_icq.gif" width="88" height="31" border="0" alt="ICQ 98a #14829301">
+                    <div class="icq-online" id="icq-status-box">UIN: 14829301<br>[*] CONECTADO</div>
+                    <button type="button" class="winamp-btn" id="icq-uhoh-btn" style="margin-top:4px;">Probar "Uh-oh!"</button>
+                </div>
+
+                <div class="win95-box">
+                    <div class="win95-box-title">SISTEMA WINDOWS 95</div>
+                    <button type="button" class="winamp-btn bsod-trigger" style="background-color:#AA0000; color:#FFFFFF;">[!] NO TOCAR</button>
+                </div>
+            </td>
+
+            <td class="content-cell" valign="top">
+                <p>
+                    <font size="2">
+                        ¡Bienvenido al canal <b>#argentina</b> de <i>irc.ciudad.com.ar</i>! Podés chatear con los pibes de 1998 y probar comandos clásicos de IRC:
+                        <code>/nick NuevoNick</code>, <code>/slap CyberTina</code>, <code>/me toma mate</code>, <code>/whois GuilleDiPa</code>, <code>/clear</code>.
+                    </font>
+                </p>
+
+                <!-- Ventana auténtica mIRC 5.4 -->
+                <div class="mirc-window">
+                    <div class="mirc-titlebar">
+                        <span>mIRC32 v5.4 - [#argentina (14 usuarios) [tn] : ¡Aguante el 0610!]</span>
+                    </div>
+
+                    <table border="1" cellpadding="0" cellspacing="0" width="100%" bordercolor="#808080">
+                        <tr>
+                            <td valign="top" bgcolor="#FFFFFF" width="74%">
+                                <div id="mirc-log" class="mirc-log"></div>
+                            </td>
+                            <td valign="top" bgcolor="#FFFFFF" width="26%">
+                                <div id="mirc-users" class="mirc-users">
+                                    <div>@ChanServ</div>
+                                    <div>@GuilleDiPa</div>
+                                    <div>+el_pibe_0610</div>
+                                    <div>+CyberTina</div>
+                                    <div>Locutorio_Flores</div>
+                                    <div>Voodoo2_Man</div>
+                                    <div>SodaFan98</div>
+                                    <div id="mirc-self-nick" style="color:#000080; font-weight:bold;">Visitante_98</div>
+                                </div>
+                            </td>
+                        </tr>
+                    </table>
+
+                    <form id="mirc-form" style="margin-top:4px;">
+                        <table border="0" cellpadding="2" cellspacing="0" width="100%">
+                            <tr>
+                                <td width="110">
+                                    <input type="text" id="mirc-nick-input" value="Visitante_98" maxlength="16" style="width:100%; font-family:'Courier New',monospace; font-size:12px;">
+                                </td>
+                                <td>
+                                    <input type="text" id="mirc-msg-input" placeholder="Escribí un mensaje o comando (/slap, /me, /nick)..." maxlength="200" style="width:100%; font-family:'Courier New',monospace; font-size:12px;">
+                                </td>
+                                <td width="75" align="right">
+                                    <input type="submit" class="winamp-btn" value="Enviar">
+                                </td>
+                            </tr>
+                        </table>
+                    </form>
+                </div>
+
+                <br>
+                <div class="retro-box">
+                    <font color="#00FF00"><b>:: COMANDOS DE mIRC DISPONIBLES ::</b></font><br>
+                    <code>/nick TuNick</code> — Cambia tu apodo en el canal.<br>
+                    <code>/slap Alguien</code> — Le pega un cachetazo clásico con una trucha gigante.<br>
+                    <code>/me acción</code> — Envía una acción en tercera persona (color violeta).<br>
+                    <code>/whois Nick</code> — Muestra la info de conexión del usuario.<br>
+                    <code>/clear</code> — Limpia la pantalla del canal.
+                </div>
+
+                <p align="center" style="margin-top: 14px;">
+                    <a class="win95-btn" style="display:inline-block; padding:6px 18px;" href="index.html">&lt;&lt; Volver al Inicio</a>
+                </p>
+            </td>
+        </tr>
+    </table>
+</center>
+
+<script src="retro.js"></script>
+</body>
+</html>

@@ -1,7 +1,7 @@
-<!DOCTYPE html>
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mis Intereses - GuilleDiPa '98</title>
     <link rel="stylesheet" type="text/css" href="style.css">
@@ -25,14 +25,22 @@
                 <ul class="win95-nav">
                     <li><a class="win95-btn" href="index.html">[*] Inicio</a></li>
                     <li><a class="win95-btn active" href="intereses.html">[+] Mis Intereses</a></li>
+                    <li><a class="win95-btn" href="software.html">[+] Software '98</a></li>
+                    <li><a class="win95-btn" href="descargas.html">[+] Descargas y Trucos</a></li>
+                    <li><a class="win95-btn" href="bitacora.html">[+] Bitácora '98</a></li>
+                    <li><a class="win95-btn" href="chat.html">[+] Chat mIRC #argentina</a></li>
+                    <li><a class="win95-btn" href="juegos.html">[+] Juegos &amp; LAN '98</a></li>
                     <li><a class="win95-btn" href="gifs.html">[+] Museo de GIFs</a></li>
                     <li><a class="win95-btn" href="links.html">[+] Links '98</a></li>
                     <li><a class="win95-btn" href="index.html#guestbook">[+] Libro de Visitas</a></li>
+                    <li><a class="win95-btn" href="frames.html" target="_top">[&gt;] Modo Marcos (Frames)</a></li>
+                    <li><a class="win95-btn" href="entrada.html">[&gt;] Puerta de Entrada</a></li>
                 </ul>
                 <hr class="green-hr">
                 <div class="winamp-box">
                     <div class="winamp-titlebar">WINAMP v1.92 - MIDI</div>
                     <div class="winamp-screen" id="winamp-status">[] Apretá PLAY, che</div>
+                    <div class="winamp-eq" id="winamp-eq">[__________]</div>
                     <select id="winamp-track" class="winamp-select">
                         <option value="soda">01. Soda Stereo (MIDI)</option>
                         <option value="doom">02. Doom II E1M1 (MIDI)</option>
@@ -42,11 +50,62 @@
                         <button type="button" class="winamp-btn" id="winamp-play">&gt; PLAY</button>
                         <button type="button" class="winamp-btn" id="winamp-stop">[] STOP</button>
                     </div>
+                    <div style="margin-top: 5px; font-size: 10px; color: #C0C0C0;">
+                        Bajar MIDI: <a id="winamp-download" href="audio/soda_ligera.mid">soda_ligera.mid</a>
+                    </div>
+                </div>
+
+                <div class="win95-box">
+                    <div class="win95-box-title">ACCESO TELEFÓNICO 0610</div>
+                    <div class="modem-screen">
+                        <div id="modem-status">[*] EN LINEA (0610)</div>
+                        <div id="modem-speed" style="color:#00FF00;">49.333 bps (56k)</div>
+                    </div>
+                    <button type="button" class="winamp-btn" id="modem-connect-btn">Reconectar 0610</button>
+                </div>
+
+                <div class="win95-box">
+                    <div class="win95-box-title">RELOJ Y PAPEL TAPIZ</div>
+                    <div class="modem-screen" style="text-align:center;">
+                        <div id="clock-98" style="color:#FFFF00;">--/--/1998 --:--:--</div>
+                        <div id="tarifa-98" style="font-size:9px; margin-top:2px;">Cargando tarifa...</div>
+                    </div>
+                    <select id="wallpaper-select" class="winamp-select" style="margin-top:4px; margin-bottom:4px;">
+                        <option value="stars">Estrellas GeoCities</option>
+                        <option value="marble">Mármol Gris</option>
+                        <option value="grid">Grilla Azul '98</option>
+                        <option value="bricks">Ladrillos Clásicos</option>
+                    </select>
+                    <button type="button" class="winamp-btn" id="stars-toggle">Estrellitas: ON</button>
+                    <button type="button" class="winamp-btn" id="fav-btn" style="margin-top:3px;">[+] Favoritos</button>
+                </div>
+
+                <div class="win95-box">
+                    <div class="win95-box-title">MI ESTADO EN ICQ</div>
+                    <img src="images/icq_flower.gif" width="32" height="32" border="0" alt="Flor de ICQ">
+                    <img src="images/badge_icq.gif" width="88" height="31" border="0" alt="ICQ 98a #14829301">
+                    <div class="icq-online" id="icq-status-box">UIN: 14829301<br>[*] CONECTADO</div>
+                    <button type="button" class="winamp-btn" id="icq-uhoh-btn" style="margin-top:4px;">Probar "Uh-oh!"</button>
+                </div>
+
+                <div class="win95-box">
+                    <div class="win95-box-title">SISTEMA WINDOWS 95</div>
+                    <button type="button" class="winamp-btn bsod-trigger" style="background-color:#AA0000; color:#FFFFFF;">[!] NO TOCAR</button>
+                </div>
+
+                <div class="award-box">
+                    <b>* PREMIO WEB '98 *</b><br>
+                    Página Más Copada<br>
+                    de Buenos Aires<br>
+                    <font size="1" color="#FFFF00">(Noviembre 1998)</font>
                 </div>
             </td>
 
             <td class="content-cell" valign="top">
-                <h2>:: MI MÁQUINA SOÑADA DE 1998 ::</h2>
+                <h2>
+                    <img src="images/pc_98.gif" width="32" height="32" align="absmiddle" alt="PC '98">
+                    :: MI MÁQUINA SOÑADA DE 1998 ::
+                </h2>
                 <table border="1" cellpadding="6" width="100%" bgcolor="#000020">
                     <tr>
                         <td width="160"><b>Microprocesador:</b></td>
@@ -78,19 +137,20 @@
                     <img src="images/rainbow_line.gif" class="pixel-art" width="440" alt="Separador">
                 </center>
 
-                <h2>:: VICIOS Y JUEGOS ::</h2>
+                <h2>:: VICIOS Y JUEGOS DE COMPETENCIA LAN ::</h2>
                 <ul>
-                    <li><b>Doom II: Hell on Earth</b> — Partidas 1 contra 1 llamando directo por módem.</li>
-                    <li><b>Quake II y Duke Nukem 3D</b> — "¡Hail to the king, baby!" en red local.</li>
-                    <li><b>Age of Empires</b> — "Wololo" a las 3 de la mañana con mate y facturas.</li>
-                    <li><b>Monkey Island 1 y 2</b> — Guardados en caja de disquetes de 3.5".</li>
+                    <li><img src="images/game_q3a.gif" width="20" height="20" align="absmiddle" alt="Q3A"> <b>Quake III Arena</b> — Duelos 1v1 a puro Railgun y Rocket Jump en <i>Q3DM17</i>.</li>
+                    <li><img src="images/game_starcraft.gif" width="20" height="20" align="absmiddle" alt="StarCraft"> <b>StarCraft (+ Brood War)</b> — Zergling rush y Siege Tanks en <i>Big Game Hunters</i>.</li>
+                    <li><img src="images/game_warcraft.gif" width="20" height="20" align="absmiddle" alt="Warcraft"> <b>Warcraft I, II y III</b> — De <i>Tides of Darkness</i> en red hasta las partidas de <i>Warcraft III</i> con amigos.</li>
+                    <li><img src="images/game_redalert.gif" width="20" height="20" align="absmiddle" alt="Red Alert"> <b>Command &amp; Conquer: Red Alert</b> — Tanques Mammoth, Tanya y <i>Hell March</i> al palo.</li>
+                    <li><img src="images/game_doom.gif" width="20" height="20" align="absmiddle" alt="Doom"> <b>Doom / Doom II</b> y <img src="images/game_wolf3d.gif" width="20" height="20" align="absmiddle" alt="Wolf3D"> <b>Wolfenstein 3D</b> — Los clásicos de id Software que empezaron la locura FPS.</li>
                 </ul>
+                <p align="right"><a href="juegos.html#lan-arena"><b>&gt;&gt; Entrá al Salón de la Fama LAN acá</b></a></p>
 
                 <h2>:: MÚSICA Y PROGRAMAS INFALTABLES ::</h2>
                 <ul>
-                    <li><b>Soda Stereo, Charly y Los Redondos</b> en archivos MIDI de 20 KB o MP3 bajados por mIRC (`#mp3_argentina`).</li>
-                    <li><b>Winamp 1.92</b> con pieles copiadas de las revistas de computación del kiosco.</li>
-                    <li><b>Netscape Communicator 4.04</b>, <b>ICQ 98a</b> y <b>mIRC 5.4</b> abiertos toda la noche.</li>
+                    <li><b>Soda Stereo, Charly y Los Redondos</b> en archivos MIDI o MP3 bajados por mIRC (<code>#mp3_argentina</code>).</li>
+                    <li><img src="images/icon_winamp.gif" width="20" height="20" align="absmiddle" alt="Winamp"> <b>Winamp 1.92</b>, <img src="images/icq_flower.gif" width="20" height="20" align="absmiddle" alt="ICQ"> <b>ICQ 98a</b>, <img src="images/icon_mirc.gif" width="20" height="20" align="absmiddle" alt="mIRC"> <b>mIRC 5.4</b> y <img src="images/icon_winzip.gif" width="20" height="20" align="absmiddle" alt="WinZip"> <b>WinZip</b>. (<a href="software.html">Ver Kit de Software '98</a>)</li>
                 </ul>
 
                 <p align="center" style="margin-top: 18px;">
