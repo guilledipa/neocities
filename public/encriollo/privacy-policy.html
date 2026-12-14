@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad — En Criollo</title>
+  <style>
+    :root {
+      color-scheme: dark light;
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --gold: #f6b40e;
+      --border: #334155;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f8fafc;
+        --card: #ffffff;
+        --text: #0f172a;
+        --muted: #475569;
+        --accent: #0284c7;
+        --gold: #b45309;
+        --border: #e2e8f0;
+      }
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      margin: 0;
+      padding: 2rem 1rem;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2rem;
+    }
+    h1 { margin-top: 0; font-size: 1.85rem; }
+    h2 { margin-top: 1.75rem; font-size: 1.2rem; color: var(--accent); }
+    p, li { color: var(--text); }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 1.5rem; }
+    .highlight {
+      border-left: 4px solid var(--gold);
+      padding: 0.75rem 1rem;
+      background: rgba(246, 180, 14, 0.08);
+      border-radius: 0 10px 10px 0;
+      margin: 1.25rem 0;
+    }
+    code {
+      background: rgba(148, 163, 184, 0.16);
+      padding: 0.1rem 0.35rem;
+      border-radius: 6px;
+      font-size: 0.9em;
+    }
+    a { color: var(--accent); }
+    footer {
+      margin-top: 2rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Política de Privacidad</h1>
+    <p class="meta"><strong>Aplicación:</strong> En Criollo (<code>ar.com.encriollo</code>) · <strong>Última actualización:</strong> Diciembre 2026</p>
+
+    <div class="highlight">
+      <strong>Resumen corto:</strong> En Criollo funciona <strong>100% de forma local en tu dispositivo por defecto</strong>. El desarrollador no opera servidores propios ni recolecta, almacena, vende ni comparte tus audios, transcripciones, resúmenes, contactos ni huellas de voz.
+    </div>
+
+    <h2>1. Procesamiento local de audios y datos</h2>
+    <p>Toda la transcripción de notas de voz, la generación de resúmenes, la búsqueda en el historial (Memoria de Audios) y el cálculo de estadísticas/logros ocurren exclusivamente en el procesador de tu teléfono mediante modelos locales (ML Kit GenAI / Gemini Nano, Whisper local y ONNX Runtime).</p>
+    <ul>
+      <li>Los archivos temporales de audio generados durante la decodificación se eliminan automáticamente al finalizar el proceso y al iniciar la aplicación.</li>
+      <li>El historial y las estadísticas se guardan únicamente en la base de datos interna privada de la app en tu dispositivo.</li>
+      <li>La copia de seguridad automática de Android y la transferencia entre dispositivos (D2D) están deshabilitadas para que tus transcripciones privadas no salgan del dispositivo sin tu acción explícita.</li>
+      <li>La aplicación no utiliza cuentas propias, analíticas, rastreadores publicitarios ni SDKs de telemetría de terceros.</li>
+    </ul>
+
+    <h2>2. Ecos — Respaldo opcional en tu propio Google Drive</h2>
+    <p>La función <strong>Ecos</strong> está <strong>desactivada por defecto</strong>. Solo si el usuario decide habilitarla de forma explícita y autorizar su cuenta de Google:</p>
+    <ul>
+      <li>La aplicación —desde tu propio teléfono— solicita únicamente el permiso mínimo <code>https://www.googleapis.com/auth/drive.file</code>, que restringe la operación exclusivamente a los archivos y carpetas creados por la propia aplicación dentro de la carpeta <code>Ecos</code> de tu Google Drive personal.</li>
+      <li>La aplicación nunca puede leer, listar, modificar ni eliminar el resto de los archivos de tu Google Drive.</li>
+      <li>La transferencia ocurre directamente por HTTPS entre tu teléfono y los servidores de Google Drive, sin servidores intermedios del desarrollador.</li>
+      <li>El usuario elige contacto por contacto qué voces respaldar (todos arrancan desactivados por defecto) o puede guardar un audio puntual de forma manual. Las copias en cola local se eliminan del teléfono inmediatamente después de que Google Drive confirma la subida.</li>
+      <li>Los tokens de acceso OAuth se solicitan en memoria a través de Google Play Services y jamás se escriben en disco. Podés desconectar Ecos en cualquier momento desde la app o revocar el permiso desde los ajustes de tu cuenta de Google.</li>
+      <li><strong>Cumplimiento con Google API Services User Data Policy:</strong> el uso y la transferencia de información recibida de las APIs de Google por parte de En Criollo cumple con la <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener noreferrer">Google API Services User Data Policy</a>, incluidos los requisitos de Uso Limitado (<em>Limited Use</em>). Los datos de Google Drive nunca se utilizan para publicidad ni para entrenar modelos de IA.</li>
+    </ul>
+
+    <h2>3. Permisos utilizados y finalidad</h2>
+    <ul>
+      <li><strong>Audio / Micrófono (<code>RECORD_AUDIO</code>):</strong> requerido técnicamente por el motor local de reconocimiento de voz de Google (ML Kit GenAI Speech Recognition) incluso para procesar archivos de audio pregrabados. <strong>La aplicación nunca graba audio desde el micrófono.</strong></li>
+      <li><strong>Contactos y fotos (sin permisos globales):</strong> cuando elegís vincular un contacto o elegir una foto para el Álbum de Figuritas, la app utiliza los selectores nativos del sistema (Android Contact Picker y Photo Picker), accediendo únicamente al elemento puntual que vos seleccionás, sin solicitar acceso a toda tu agenda ni galería.</li>
+      <li><strong>Notificaciones (<code>POST_NOTIFICATIONS</code>, opcional):</strong> utilizado solo si activás el modo Piloto Automático para mostrarte un acceso directo local "Resumir ahora" cuando recibís una nota de voz.</li>
+      <li><strong>Acceso a notificaciones (<code>BIND_NOTIFICATION_LISTENER_SERVICE</code>, opcional):</strong> desactivado por defecto. Solo se usa si el usuario lo habilita manualmente en los ajustes de Android para detectar notificaciones locales de notas de voz de apps de mensajería y ofrecer un acceso directo para resumirlas. El contenido de las notificaciones nunca se envía al desarrollador ni a terceros.</li>
+      <li><strong>Acceso a carpeta seleccionada (Storage Access Framework, opcional):</strong> si decidís conectar la carpeta de notas de voz mediante el selector oficial de Android, la app accede exclusivamente a esa carpeta autorizada por vos.</li>
+      <li><strong>Internet (<code>INTERNET</code>):</strong> se utiliza únicamente cuando el usuario decide: (a) descargar modelos de IA open-source opcionales (Whisper / CAM++) a través de HTTPS desde repositorios públicos (Hugging Face / GitHub), o (b) habilitar Ecos para subir los recuerdos que elija directamente a su propio Google Drive por HTTPS. Todo tráfico HTTP sin cifrar está bloqueado.</li>
+    </ul>
+
+    <h2>4. Control y eliminación de tus datos</h2>
+    <p>Podés borrar resúmenes individuales, limpiar tu historial, desconectar Ecos o borrar todos los datos locales desde la app en cualquier momento, o eliminar el almacenamiento completo desde los Ajustes de Android. Los archivos guardados en tu carpeta <code>Ecos</code> de Google Drive pertenecen exclusivamente a tu cuenta y podés gestionarlos o eliminarlos directamente desde Google Drive.</p>
+
+    <h2>5. Privacidad de menores</h2>
+    <p>La aplicación no recolecta datos personales de ninguna persona, incluidos menores de 13 años.</p>
+
+    <h2>6. Cambios en esta política</h2>
+    <p>Cualquier actualización futura de esta política de privacidad se publicará en esta misma dirección web indicando la fecha de actualización.</p>
+
+    <h2>7. Contacto</h2>
+    <p>Si tenés dudas o consultas sobre privacidad o seguridad de <strong>En Criollo</strong>, podés escribir a: <a href="mailto:soporte@latitud34.casa"><strong>soporte@latitud34.casa</strong></a>.</p>
+
+    <footer>
+      En Criollo es una aplicación independiente y no está afiliada, asociada ni respaldada por WhatsApp LLC ni Meta Platforms, Inc.
+    </footer>
+  </main>
+</body>
+</html>
