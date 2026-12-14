@@ -535,6 +535,18 @@
 
         var catalog = [
             {
+                title: "Mis Apps de Android — En Criollo y Laboratorio GuilleDiPa",
+                url: "apps.html",
+                desc: "Mis aplicaciones para Android: conocé En Criollo (audios a texto 100% local en tu teléfono) y futuros proyectos.",
+                keys: "android apps en criollo encriollo audios transcripcion resumenes google drive ecos movil celular"
+            },
+            {
+                title: "En Criollo — Web Oficial con Fileteados Porteños",
+                url: "encriollo/index.html",
+                desc: "Landing de la app Android En Criollo (ar.com.encriollo), contacto soporte@latitud34.casa y Política de Privacidad.",
+                keys: "en criollo encriollo ar.com.encriollo fileteado porteño soporte latitud34 android"
+            },
+            {
                 title: "Kit de Software '98 (Estilo TUCOWS - 5 Vaquitas)",
                 url: "software.html",
                 desc: "Los infaltables apenas formateás: ICQ 98a, Winamp, mIRC, WinZip, ARJ, GetRight y RealPlayer.",
@@ -1215,6 +1227,8 @@
         if (!randBtn) return;
 
         var sites = [
+            "apps.html",
+            "encriollo/index.html",
             "intereses.html",
             "software.html",
             "descargas.html",
