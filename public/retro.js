@@ -547,6 +547,12 @@
                 keys: "en criollo encriollo ar.com.encriollo fileteado porteño soporte latitud34 android"
             },
             {
+                title: "Nunca Taxi — Taller, Reventa y Picadas (Argentina '98)",
+                url: "nunca-taxi/index.html",
+                desc: "Juego retro Android inspirado en MS-DOS, Hot Rod 1 y 2, tuercas, Argentina y fernet. Screenshots, clásicos reales y roadmap.",
+                keys: "nunca taxi autos clasicos falcon torino chevy fernet hot rod street rod dos picadas galvez obd tuneo album figuritas"
+            },
+            {
                 title: "Kit de Software '98 (Estilo TUCOWS - 5 Vaquitas)",
                 url: "software.html",
                 desc: "Los infaltables apenas formateás: ICQ 98a, Winamp, mIRC, WinZip, ARJ, GetRight y RealPlayer.",
@@ -1229,6 +1235,7 @@
         var sites = [
             "apps.html",
             "encriollo/index.html",
+            "nunca-taxi/index.html",
             "intereses.html",
             "software.html",
             "descargas.html",
