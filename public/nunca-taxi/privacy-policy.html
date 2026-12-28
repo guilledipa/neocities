@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad — Nunca Taxi</title>
+  <style>
+    :root {
+      color-scheme: dark light;
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --gold: #f6b40e;
+      --border: #334155;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f8fafc;
+        --card: #ffffff;
+        --text: #0f172a;
+        --muted: #475569;
+        --accent: #0284c7;
+        --gold: #b45309;
+        --border: #e2e8f0;
+      }
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      margin: 0;
+      padding: 2rem 1rem;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2rem;
+    }
+    h1 { margin-top: 0; font-size: 1.85rem; }
+    h2 { margin-top: 1.75rem; font-size: 1.2rem; color: var(--accent); }
+    p, li { color: var(--text); }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 1.5rem; }
+    .highlight {
+      border-left: 4px solid var(--gold);
+      padding: 0.75rem 1rem;
+      background: rgba(246, 180, 14, 0.08);
+      border-radius: 0 10px 10px 0;
+      margin: 1.25rem 0;
+    }
+    code {
+      background: rgba(148, 163, 184, 0.16);
+      padding: 0.1rem 0.35rem;
+      border-radius: 6px;
+      font-size: 0.9em;
+    }
+    a { color: var(--accent); }
+    footer {
+      margin-top: 2rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Política de Privacidad</h1>
+    <p class="meta"><strong>Aplicación:</strong> Nunca Taxi (<code>ar.com.nuncataxi</code>) · <strong>Última actualización:</strong> Diciembre 2026</p>
+
+    <div class="highlight">
+      <strong>Resumen corto:</strong> Nunca Taxi es un juego para un solo jugador que funciona <strong>en tu dispositivo</strong>. No tiene cuentas, publicidad ni analíticas. El desarrollador no opera servidores propios ni recibe, almacena, vende ni comparte tu partida, lo que le escribís o dictás a los personajes ni ningún dato personal.
+    </div>
+
+    <h2>1. Partida y datos del juego</h2>
+    <p>Tu progreso (caja, autos, garaje, historial de operaciones, decoración, nombre del taller y preferencias) se guarda únicamente en el almacenamiento interno privado de la app en tu dispositivo.</p>
+    <ul>
+      <li>La aplicación no utiliza cuentas propias, inicio de sesión ni publicidad, y el desarrollador no incorpora analíticas propias ni recibe datos de uso.</li>
+      <li>Si tenés activada la copia de seguridad de Android en tu teléfono, el sistema puede incluir tu partida en el respaldo de tu propia cuenta de Google, bajo las condiciones de ese servicio. El desarrollador no tiene acceso a esa copia. Los modelos de IA descargados no se incluyen en el respaldo.</li>
+    </ul>
+
+    <h2>2. Diálogos con IA en el dispositivo</h2>
+    <p>Los vendedores y rivales hablan mediante modelos de lenguaje que se ejecutan <strong>en tu teléfono</strong>: Gemini Nano a través de los servicios de IA del sistema (Android AICore / ML Kit GenAI) cuando está disponible, un modelo local opcional con LiteRT-LM, o respuestas predefinidas del propio juego.</p>
+    <ul>
+      <li>Lo que escribís en la charla se procesa en el dispositivo y no se envía al desarrollador ni a servidores de terceros.</li>
+      <li>La conversación con cada cliente no se guarda en la partida: se descarta al terminar ese encuentro.</li>
+      <li>Precios, dinero y resultados los calcula el propio juego; la IA solo genera el texto de los personajes.</li>
+      <li>Para usar Gemini Nano, la app incluye el SDK ML Kit de Google. Según la documentación de Google, ese SDK procesa el contenido en el dispositivo, pero puede enviar a Google datos técnicos de uso y diagnóstico (por ejemplo, información del dispositivo y de la app, métricas de rendimiento y códigos de error), bajo la <a href="https://policies.google.com/privacy" rel="noopener noreferrer">política de privacidad de Google</a>. El desarrollador no recibe esos datos.</li>
+    </ul>
+
+    <h2>3. Dictado por voz (opcional)</h2>
+    <p>Podés hablarle al vendedor tocando el botón <strong>VOZ</strong>. Es opcional: el juego se puede completar escribiendo.</p>
+    <ul>
+      <li>El micrófono se usa solo mientras dictás, después de que tocás el botón, y se detiene al terminar la frase o al salir de la app. La aplicación no graba en segundo plano.</li>
+      <li>La aplicación no guarda ni transmite el audio. Para convertir la voz en texto usa el servicio de reconocimiento de voz configurado en tu dispositivo (por ejemplo, el de Google). Según el teléfono y su configuración, ese servicio puede procesar el audio en el dispositivo o en los servidores de su proveedor, bajo la política de privacidad de ese proveedor.</li>
+      <li>El texto reconocido se coloca en el campo de mensaje y se trata igual que un mensaje escrito.</li>
+    </ul>
+
+    <h2>4. Descarga opcional de modelos de IA</h2>
+    <p>Si elegís instalar un modelo local desde el menú del juego, la app lo descarga por HTTPS desde el repositorio público <a href="https://huggingface.co/litert-community" rel="noopener noreferrer">litert-community de Hugging Face</a> y verifica su integridad.</p>
+    <ul>
+      <li>La descarga no incluye datos de tu partida ni identificadores tuyos. Como en cualquier conexión de internet, Hugging Face recibe datos técnicos de la conexión, como tu dirección IP, bajo su propia política de privacidad.</li>
+      <li>Podés borrar el modelo descargado en cualquier momento desde el mismo menú.</li>
+    </ul>
+
+    <h2>5. Permisos utilizados y finalidad</h2>
+    <ul>
+      <li><strong>Micrófono (<code>RECORD_AUDIO</code>, opcional):</strong> únicamente para el dictado por voz descripto en el punto 3. Se solicita la primera vez que tocás el botón de voz y podés negarlo o revocarlo desde los Ajustes de Android.</li>
+      <li><strong>Internet (<code>INTERNET</code>):</strong> se utiliza únicamente cuando decidís descargar un modelo de IA opcional (punto 4). El enlace al sitio web del proyecto en los créditos se abre en tu navegador, fuera de la app.</li>
+    </ul>
+
+    <h2>6. Control y eliminación de tus datos</h2>
+    <p>Podés empezar una carrera nueva desde el juego, borrar los modelos descargados desde el menú de IA, o eliminar todos los datos desde los Ajustes de Android (<em>Almacenamiento → Borrar datos</em>) o desinstalando la aplicación. Como el desarrollador no recibe datos tuyos, no hay nada que solicitar que se elimine de su lado.</p>
+
+    <h2>7. Privacidad de menores</h2>
+    <p>La aplicación no recolecta datos personales de ninguna persona, incluidos menores de 13 años. El juego incluye humor y temáticas pensadas para un público adolescente y adulto.</p>
+
+    <h2>8. Cambios en esta política</h2>
+    <p>Cualquier actualización futura de esta política de privacidad se publicará en esta misma dirección web indicando la fecha de actualización.</p>
+
+    <h2>9. Contacto</h2>
+    <p>Si tenés dudas o consultas sobre privacidad o seguridad de <strong>Nunca Taxi</strong>, podés escribir a: <a href="mailto:soporte@latitud34.casa"><strong>soporte@latitud34.casa</strong></a>.</p>
+
+    <footer>
+      Nunca Taxi es un juego independiente. Todos los personajes, patentes y situaciones son ficticios.
+    </footer>
+  </main>
+</body>
+</html>
